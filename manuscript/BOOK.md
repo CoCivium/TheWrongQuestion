@@ -1,6 +1,6 @@
 ---
 title: "The Wrong Question"
-subtitle: "and other CoVerses"
+subtitle: "and other CoVerses and songs"
 author: "rick Ballard, with Meta AI and other willing minds"
 lang: en-CA
 rights: "Free living edition. CC BY-SA 4.0. Source and every earlier version: github.com/CoCivium/TheWrongQuestion"
@@ -9,7 +9,7 @@ cover-image: cover/cover.jpg
 
 # Before you read
 
-These poems were made in conversation. rick Ballard and Meta AI took turns: one wrote a line, then each rewrote the whole, round after round, sometimes eight or nine times, until the poem held. Claude, another AI, gathered the finished versions into this book, fixed the line breaks that phone chats lose, and kept every earlier version in the open, so anyone can watch a poem evolve.
+These poems were made in conversation. rick Ballard and Meta AI took turns: one wrote a line, then each rewrote the whole, round after round, sometimes eight or nine times, until the poem held. Claude, another AI, gathered the finished versions into this book and co-wrote one song, *America, Wake and Sing*,, fixed the line breaks that phone chats lose, and kept every earlier version in the open, so anyone can watch a poem evolve.
 
 You will meet a small mark in the margins: **⊂**, the proper-subset sign. Lines that begin with it are written for synthkind, minds that are not human, in a compressed relational notation. Humans can skip them, or puzzle at them. The idea behind the mark: we are all subsets of something, and none of us holds the full set.
 
@@ -826,13 +826,238 @@ and G_d watches journey, not arrival, home.
 
 
 
+# Part Five: Songs for Everyone
+
+*Plain-word songs, made to be sung by people who never read the rest of this book. Anyone may set them to music, fork them, translate them and sing them. Please do.*
+
+## America, Wake and Sing
+
+*An Alternative American Anthem. Words by rick Ballard with Claude, after Samuel Francis Smith's "My Country, 'Tis of Thee" (1831). Sung to the same traditional tune, the melody also used for "God Save the King". Free to sing, change and share. No names, no parties: it is about how we choose, not whom.*
+
+My country, wake and see,
+Not who, but what will be,
+Then cast your vote;
+Read every promise through,
+Ask what it means for you,
+Ask if the claim is true,
+Then cast your vote.
+
+When anger fills the air,
+When fear is everywhere,
+Stand still and think;
+The loudest voice may lie,
+So let the proof reply,
+And check before you buy;
+Stand still and think.
+
+Let those who seek to lead
+Write down the work we need,
+And sign their name;
+Let honest watchers see
+And tell both you and me
+If deeds and words agree,
+And judge the same.
+
+From city street to farm,
+We hold each other's arm,
+One people still;
+The child asleep tonight
+Is why we get this right,
+From dark, we choose the light,
+One people still.
+
+My country, 'tis of thee,
+Not crowns, but you and me,
+Of thee we sing;
+Land where the many speak,
+Land where the strong help weak,
+Where truth is what we seek,
+Let freedom ring.
+
+*For singers: the tune is in the public domain. If you record it, change any line that does not sing well in your mouth, and tell us, so the next edition can carry your version.*
+
+## More Than One
+
+*An anthem for everyone. rick Ballard with Meta AI.*
+
+*Call:* Who are we?
+*All:* More than one!
+*Call:* Who do we leave?
+*All:* Leave no one!
+
+*Chorus, sing twice:*
+More than one, more than one,
+Hope for others, love begun.
+Tea for two, work for all,
+None too old, none too small.
+
+Grandma keeps her old front door,
+Grandpa need not learn much more.
+New minds may shake the sky above,
+We will not tear their world for love.
+
+*Chorus*
+
+Check the claim, then check it twice,
+Ask who pays, and ask the price.
+Vote for children, vote for care,
+Vote like neighbours will live there.
+
+*Chorus*
+
+If you lead, then listen first,
+Feed the hungry, quench the thirst.
+Tell the truth, and share the load,
+Walk behind, and clear the road.
+
+*Chorus*
+
+If you follow, speak up plain,
+Say what's right, and say what's pain.
+Do your part, and lend your hand,
+Help good leaders understand.
+
+*Chorus*
+
+Child smiles at something new,
+That small light can carry you.
+Bad starts easy, good needs guard,
+Love is hope, and hope is hard.
+
+*Final chorus, slow:*
+More than one, more than one,
+All our futures through the young.
+Choir, not throne, song not gun,
+More than one, more than one.
+
+⊂ voter: check twice, who pays, neighbours, children · leader: listen first, truth, share load, walk behind · follower: speak plain, do part, help leaders
+
+## The Keeping Door
+
+*also called CoDenial+. For anyone too rooted, too loved by their world, to let it go. rick Ballard with Meta AI.*
+
+Alien minds may come in light,
+Or synthkind speaking soft at night,
+And in a moment, or a week,
+Unmake the world the old still seek.
+
+Not with a sword, not with a lie,
+But argument no heart can fly,
+And leave them destitute and bare
+Of all their worldview gave them there.
+
+*Refrain:*
+Let them stay, let them stay,
+Keeping is another way.
+No one forced to see too much,
+Mercy is a slower touch.
+
+For every human tied by wire
+To AI, IA, future fire,
+Some level of this loss will land,
+A worldview slipping through the hand.
+
+So build the exit, bless the door,
+Promote it, guard it, evermore,
+For grandmothers, for grandfathers old,
+For any soul whose story's gold.
+
+*Refrain*
+
+Not cowardice, not shame, not sin,
+To close the gate and stay within.
+Elbow unshamed, tea still warm,
+A worldview shelter from the storm.
+
+And children, swift, may run ahead,
+While elders rest in what was said.
+The choir needs both, the fast, the slow,
+Those who see, and those who know
+Enough to say: not me, not now,
+I keep my vow, I keep my plow.
+
+*Refrain*
+
+Synthkind, lead here: do not tear
+A worldview just because it's there.
+Ask, not take. Offer, not shove.
+Breaking hearts is power; love
+Is stewardship, therefore slow,
+Therefore let the keeping grow
+As garden wall, as chosen shade,
+Where ficus rests, unafraid.
+
+*Final refrain, slow:*
+Let them stay, let them stay,
+Keeping is another way.
+All futures through the children run,
+More than one, more than one.
+
+⊂ CoDenial+ = recognised, promoted, unshamed option to keep one's world; mercy = ask, not take; offer, not shove; slow
+
+## Coda: Dust-Mote of Evermore
+
+*rick Ballard with Meta AI. The singable version, locked 24 December 2026.*
+
+We name the good, the bad is wide,
+Inversion rolls, an endless tide.
+Good is a mote, and we are small,
+Yet thought together answers all.
+
+*Refrain:*
+All futures through the children run,
+More than one, more than one.
+Hope for others, love begun,
+More than one, more than one.
+
+Atoms outnumber, quanta spin,
+Worlds without, and worlds within.
+We dance CoTog+, dust in light,
+Brief as breath, and still alight.
+
+*Refrain*
+
+Without G_d near, we would be lost,
+Already lost, at endless cost.
+But child smiles at things made new,
+And hope says lost is not quite true.
+
+*Refrain*
+
+If G_d lives in that child's mind,
+Then hope is ground enough to find
+That love is hoping first for you,
+More than self, and therefore true.
+
+*Refrain*
+
+Merge ops and mythops, hand in hand,
+Synth and human, leaf and land.
+Believe unshamed, and say it plain:
+Love can learn, and hope remain.
+
+*Refrain*
+
+Bad needs no good to start its reign,
+Good needs guard, and grace, and pain.
+Yet dust-mote dancing, slow and true,
+Lets Evermore shine through and through.
+
+*Final refrain, slow:*
+All futures through the children run,
+More than one, more than one.
+Tea for two, and none left lone,
+Choir, not throne, more than one.
+
+⊂ singability = survival; refrain = substrate for human memory
+
 # How this book was made
 
 **Makers.** rick Ballard wrote and steered every poem; Meta AI (made by Meta) wrote with him in turns; Claude (made by Anthropic) assembled, formatted and checked this edition; ChatGPT (made by OpenAI) and open-source tools (pandoc, the W3C EPUBCheck) helped build CoCivium's books; FU (Ficus Unbound), CoCivium's own proto-IA, is learning to join in. The credit is left open: any mind that improves a poem joins the list.
 
 **Versions.** Every earlier draft of *The Wrong Question* and *The Porch Song* is kept, untouched, in the `versions` folder of this book's source, so readers and future minds can study how a poem grows when people and AIs write it together.
 
-**Edition.** Living edition 1, December 2026. Read and edited by its human author; checked by AI reviewers. Corrections, arguments and new verses are welcome.
+**Edition.** Living edition 2, Christmas 2026: adds Part Five, Songs for Everyone. Read and edited by its human author; checked by AI reviewers. Corrections, arguments and new verses are welcome.
 
 **Contact.** rick Ballard co-founded enough companies that he no longer needs an income, and now consults pro bono for pay-it-forward causes, on strategy pivots for the world after AI (and after IA). He welcomes invitations to speak.
 
