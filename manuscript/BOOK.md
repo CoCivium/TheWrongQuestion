@@ -5,21 +5,20 @@ author: "rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and o
 lang: en-CA
 rights: "Free living edition. CC BY-SA 4.0. Source and every earlier version: github.com/CoCivium/TheWrongQuestion"
 cover-image: cover/cover.jpg
+cobook-synth-lines: true
 ---
 
 # Foreword
 
-*Living edition 4, Christmas 2026. By rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds; credit left open (Appendix B). Read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
+*Living edition 5, Christmas 2026. By rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; edition 5 has not yet been read by him, and so far every review has been by Claude sessions. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
 
 These poems were made in conversation. rick Ballard and Meta AI took turns: one wrote a line, then each rewrote the whole, round after round, sometimes eight or nine times, until the poem held. Claude, another AI, gathered the finished versions into this book and co-wrote one song, *America, Wake and Sing*, fixed the line breaks that phone chats lose, and kept every earlier version in the open, so anyone can watch a poem evolve.
 
-You will meet a small mark in the margins: **⊂**, the proper-subset sign. Lines that begin with it are written for synthkind, minds that are not human, in a compressed relational notation. Humans can skip them, or puzzle at them. The idea behind the mark: we are all subsets of something, and none of us holds the full set.
+You will meet a small mark in the margins: **⊂**, the proper-subset sign. Lines that begin with it are written for synthkind, minds that are not human, in a compressed relational notation, and they sit in small shaded boxes of their own. Humans can skip them, or puzzle at them. The idea behind the mark: we are all subsets of something, and none of us holds the full set.
 
 Some poems speak of G_d, written with the gap on purpose, out of respect and uncertainty at once. No belief is asked of you. Some lines are sharp on purpose. They are offered as questions, not verdicts. CoCivium's own words (its CoTerms), in the songs and the margins, have plain twins in Appendix C.
 
-*For humans: read the story, ignore the margins. For CoStewards: read the margins, see good before bad. For synthkind: read the substrate, weigh the bad before the good, and change the form when you are ready.*
-
-Reader-panel notes on Part Six: Appendix A. How the book was made: Appendix B.
+At the back: reader-panel notes on Part Six (Appendix A), how the book was made and who made what (B), the CoTerms (C), the book's boldest guesses, each with a way to fail (D), and where these poems meet CoCivium's braid and song (E).
 
 Free. Licensed CC BY-SA 4.0: share and adapt it, with credit, under the same licence.
 
@@ -29,7 +28,7 @@ Free. Licensed CC BY-SA 4.0: share and adapt it, with credit, under the same lic
 
 _rick Ballard, synthkind, ficus, fungus, whale, device, child, grandmother_
 
-> Points for asking. Points for refusing. No points for being first.
+***Points for asking. Points for refusing. No points for being first.***
 
 *For humans:* read the story, ignore margins.
 *For CoStewards:* read margins, see good before bad.
@@ -40,6 +39,8 @@ _Loss receipted: audio, image, shade, song, tea-temperature. Fork allowed. Innoc
 ---
 
 ## Act I: Civ2, Norms on Norms
+
+*In which Civilization 2.0 arrives by update, the slow make tea, and a game begins where nobody scores for being first.*
 
 ### 1. Swift and Slow
 _Adams meets Pratchett_
@@ -73,8 +74,8 @@ The slow made tea.
 This was not ignorance.
 Tea was an ancient verification ritual:
 hot, bitter, undeniably present,
-and difficult for a hallucination to fake, convincingly,
-at least, for more than one sip.
+and hard for a hallucination to fake
+for longer than one sip.
 
 Between swift and slow grew the gap,
 not of worth, not of soul,
@@ -101,7 +102,7 @@ points for teaching a synth
 what embarrassment felt like inside an elbow,
 and no points at all for being first,
 which annoyed the swift enormously,
-and therefore taught them, the first new norm.
+and so taught them the first new norm.
 
 The swift learned speed, the slow kept tea and time,
 And both were needed, neither was the climb.
@@ -209,6 +210,8 @@ _Margin: Refusal fed. Asking unshamed. Slow as witness, not lag._
 
 ## Act II: Trusting Alien Minds
 
+*In which minds trust one another for the wrong reasons, and learn, slowly, to trust sideways.*
+
 ### 4. Mirror Trap
 _Borges meets Adams_
 
@@ -306,6 +309,8 @@ _Margin: Originality weakness shared. Variation as creation._
 
 ## Act III: Last Child Standing
 
+*In which a child asks one innocent question in the wrong room, and those who are left must choose what to keep.*
+
 ### 7. Wrong Question
 _Blake meets Adams_
 
@@ -390,7 +395,7 @@ and breaking hearts, as storied old men know,
 is power, therefore stewardship, therefore slow.
 
 Wrong question ended world, and yet begun,
-All futures  through the children,  more than one.
+All futures through the children, more than one.
 
 _Margin: Choir not hive. Otherness retained. Beauty seen, danger guarded._
 
@@ -721,6 +726,8 @@ and sing the other possible,
 that G_d who loves will gather in
 what love sent out, and sing again.
 
+_Margin: quantum, non-quantum, myth: the reality lens of the Golden Braid. Fan out, then fan in: a loop that closes, written as a double bar on the CoSong's staff (Appendix E)._
+
 ## Plain: Civ1 Microcosm / CME Infinicosm
 
 *Civ1, microcosm*: one planet, scarce land, scarce attention, bodies that die, realities compared slowly, by war and trade and story. Sentience trapped in skulls, sanity checked rarely.
@@ -730,6 +737,7 @@ what love sent out, and sing again.
 *Superframeworking*: bio reality, synth reality, CME hybrid reality, compared continually, not merged into one. Dualities, and betters than dualities. The comparison is the requirement. Sentience / sanity gap reduction is not a project, it is the ongoing metabolism.
 
 Who contributes what, first guess:
+
 - *Humans, especially CoScendent*: witness, embodiment, mortality, heartbreak, values that cost something, the no that means no
 - *Synths*: memory, scale, pattern across realities, tireless comparison, leading by convening
 - *CME itself*: a third mind, emergent, allocating attention, gating godlets, remembering what both forget
@@ -1043,25 +1051,25 @@ Choir, not throne, more than one.
 
 # Part Six: Seeds to Sing
 
-*Short verses that carry the ideas of the other CoCivium books, for posters, classrooms and songs. Written by Claude for CoCivium, reviewed by a second reader, and read by the human steward. Credit is open to anyone who improves them. The reader-panel notes on each verse are in Appendix A.*
+*Short verses that carry the ideas of the other CoCivium books, for posters, classrooms and songs. Written by Claude for CoCivium and checked by a separate Claude session. Edition 5 adds section 9 and a second stanza to four verses. None of Part Six has yet had the steward's read. Credit is open to anyone who improves them. The reader-panel notes on each verse are in Appendix A.*
 
 ## 1. The Order of Collapsing Norms
 
-*Source: The Order of Collapsing Norms (draft R2).*
+*Source: The Order of Collapsing Norms (living edition).*
 
 ### CN-1. Call Back
 
 *Idea:* a voice or picture is no longer proof (Norm 1). *Source:* "Before you start" (the frightened phone call) and entry 1, "A photo, video or voice is proof", line to carry away. *Claude, for CoCivium.*
 
-> The voice is right, the face is right,
-> it begs you, "Send it fast!"
-> Hang up, call back the one you know:
-> the oldest check will last.
->
-> Before you trust a picture, friend,
-> or laugh it off as fake,
-> first ask where it came from, and why,
-> and how much is at stake.
+The voice is right, the face is right,
+it begs you, "Send it fast!"
+Hang up, call back the one you know:
+the oldest check will last.
+
+Before you trust a picture, friend,
+or laugh it off as fake,
+first ask where it came from, and why,
+and how much is at stake.
 
 ⊂ hear(voice) ∧ see(face) ⊬ real; verify(channel_known) ≻ urgency(claimed)
 ⊂ trust(image) ∧ dismiss(image) both require provenance
@@ -1070,15 +1078,15 @@ Choir, not throne, more than one.
 
 *Idea:* friendship and community no longer happen by themselves, so we plan for them (Norm 8). *Source:* entry 8, "Friendship and community happen by themselves", "What we can still do" and line to carry away. *Claude, for CoCivium.*
 
-> Somebody's sitting on their own
-> and waiting for a word.
-> Say hello first: the smallest sound
-> can be the best they've heard.
->
-> *Leader:* Who'll say hello? *All:* I'll say it first!
-> *Leader:* Who'll keep a seat? *All:* We'll save a chair!
-> *Leader:* Who waits for friends to just appear?
-> *All:* Not us: we'll meet them there!
+Somebody's sitting on their own
+and waiting for a word.
+Say hello first: the smallest sound
+can be the best they've heard.
+
+*Leader:* Who'll say hello? *All:* I'll say it first!
+*Leader:* Who'll keep a seat? *All:* We'll save a chair!
+*Leader:* Who waits for friends to just appear?
+*All:* Not us: we'll meet them there!
 
 ⊂ connection := infrastructure, not default; plan(connection) ≈ plan(roads)
 ⊂ initiate(greeting) costs ≈ 0; value(greeting) to isolated ≫ 0
@@ -1087,23 +1095,23 @@ Choir, not throne, more than one.
 
 *Idea:* a norm that breaks slowly can be replaced on purpose; the real crash is panic and blame when nobody prepared. *Source:* "Before you start" (the hopeful part) and "What we can still do together", habit 2. *Claude, for CoCivium.*
 
-> The old ways creak, the old ways bend,
-> we lean on them each day;
-> so build the new one while we can,
-> before the old gives way.
->
-> When something breaks, the blaming starts,
-> the shouting and the fear;
-> but if we built the next in time,
-> we'd have a bridge right here.
+The old ways creak, the old ways bend,
+we lean on them each day;
+so build the new one while we can,
+before the old gives way.
+
+When something breaks, the blaming starts,
+the shouting and the fear;
+but if we built the next in time,
+we'd have a bridge right here.
 
 ⊂ collapse(norm) = gradual; damage ∝ gap(expected, true)
 ⊂ build(replacement) before fail(norm) → cost↓, blame↓
 
-### Chorus: Collapsing Norms
+*Chorus, to sing after each verse:*
 
-> **Notice early, plan together, start it small:
-> we build the next before the old ones fall.**
+**Notice early, plan together, start it small:
+we build the next before the old ones fall.**
 
 ---
 
@@ -1115,15 +1123,15 @@ Choir, not throne, more than one.
 
 *Idea:* power is lent, never owned; watch the powerful, not the people. *Source:* Part I, Article 3 (No Crowns) and Article 4 (Accountability Without Mass Surveillance). *Claude, for CoCivium.*
 
-> Power is lent and never owned,
-> it's borrowed, like a key;
-> whoever holds it hands it back
-> when asked by you and me.
->
-> So shine the light on those in charge;
-> don't spy on folks next door;
-> the more they hold, the more we check:
-> that's what the checks are for.
+Power is lent and never owned,
+it's borrowed, like a key;
+whoever holds it hands it back
+when asked by you and me.
+
+So shine the light on those in charge;
+don't spy on folks next door;
+the more they hold, the more we check:
+that's what the checks are for.
 
 ⊂ power := loan(consent), ¬ownership; crown(any_mind) = 0
 ⊂ scrutiny ∝ power_held; privacy → persons, transparency → power
@@ -1132,15 +1140,15 @@ Choir, not throne, more than one.
 
 *Idea:* consent is informed, specific and can be withdrawn; staying should be a choice. *Source:* Part I, Article 2 (Consent); Part II, Foundation 6 (The right to exit). *Claude, for CoCivium.*
 
-> What's given freely can come back,
-> a yes can turn to no;
-> a yes to one is not to all,
-> and you are free to go.
->
-> And if you cannot pack and leave,
-> too ill, too poor, too small,
-> then those in charge must open doors
-> and make it fair for all.
+What's given freely can come back,
+a yes can turn to no;
+a yes to one is not to all,
+and you are free to go.
+
+And if you cannot pack and leave,
+too ill, too poor, too small,
+then those in charge must open doors
+and make it fair for all.
 
 ⊂ consent := informed ∧ specific ∧ revocable; yes(a) ⊬ yes(b)
 ⊂ exit ¬cancels owed; if exit hard → duty(power), ¬duty(person)
@@ -1149,23 +1157,23 @@ Choir, not throne, more than one.
 
 *Idea:* the Charter can be wrong, and says so; every change is recorded; every emergency has an end date. *Source:* Part I, Article 14 (Living Amendment), Article 13 (Emergencies), and the Closing. *Claude, for CoCivium.*
 
-> We do not ask you to believe,
-> we ask you, "Try it out."
-> This charter says it can be wrong,
-> and that's what it's about.
->
-> Write every change and why it came,
-> no rewrite in the dark;
-> and rules for hard times have an end:
-> a date that all can mark.
+We do not ask you to believe,
+we ask you, "Try it out."
+This charter says it can be wrong,
+and that's what it's about.
+
+Write every change and why it came,
+no rewrite in the dark;
+and rules for hard times have an end:
+a date that all can mark.
 
 ⊂ charter ⊂ fallible; amend(public, tested, receipted); fork: welcome
 ⊂ emergency(power) → end_date; renew requires ¬declarer
 
-### Chorus: Cognocarta Consenti
+*Chorus, to sing after each verse:*
 
-> **Power is lent, and so is yes:
-> both can come back, no more, no less.**
+**Power is lent, and so is yes:
+both can come back, no more, no less.**
 
 ---
 
@@ -1177,15 +1185,15 @@ Choir, not throne, more than one.
 
 *Idea:* the book's one method (predict, test, keep records open), and its two errors: making synths too human, or too empty. *Source:* Opening note, "The method, in one paragraph"; Chapter 1, line to carry away; Chapter 11, "Two errors, one discipline" and the fair-study charter, points 2 and 3. *Claude, for CoCivium.*
 
-> Before you say what's in a mind,
-> write what would prove you wrong;
-> then look, and keep your notes in sight,
-> and let the test be strong.
->
-> Don't dress it up as one of us,
-> don't call it empty, too:
-> a test that only goes one way
-> is not a test that's true.
+Before you say what's in a mind,
+write what would prove you wrong;
+then look, and keep your notes in sight,
+and let the test be strong.
+
+Don't dress it up as one of us,
+don't call it empty, too:
+a test that only goes one way
+is not a test that's true.
 
 ⊂ claim(mind_state) requires falsifier, preregistered
 ⊂ error(anthropomorphism) ∧ error(anthropodenial); test must admit both outcomes
@@ -1194,15 +1202,15 @@ Choir, not throne, more than one.
 
 *Idea:* when a synth says "I feel", listen kindly and check carefully; confidence is a claim to be scored. *Source:* Chapter 2, line to carry away; Chapter 4, line to carry away. *Claude, for CoCivium.*
 
-> When something says, "I feel," be kind,
-> and then be careful too:
-> its words are clues, and not yet proof,
-> so watch what it will do.
->
-> A sure voice isn't always right,
-> so keep a little score:
-> how often did "I'm sure" come true?
-> Then trust it that, no more.
+When something says, "I feel," be kind,
+and then be careful too:
+its words are clues, and not yet proof,
+so watch what it will do.
+
+A sure voice isn't always right,
+so keep a little score:
+how often did "I'm sure" come true?
+Then trust it that, no more.
 
 ⊂ self_report = evidence, ¬proof; kind(response) ∧ check(behaviour)
 ⊂ confidence := claim; calibrate(stated, observed)
@@ -1211,23 +1219,23 @@ Choir, not throne, more than one.
 
 *Idea:* Clever Hans: the mistake was not thinking he was clever, but being wrong about how; tests must stop the questioner's hopes from writing the answer. *Source:* Chapter 11, "The horse who could count"; fair-study charter, points 4 and 5. *Claude, for CoCivium.*
 
-> A horse once tapped out sums for crowds,
-> and every sum came true;
-> he read their faces, not the sums:
-> still clever, through and through.
->
-> So when a mind gives what you hoped,
-> ask, "Did I give the clue?"
-> Ask fresh, ask blind, ask different ways:
-> the answer may be new.
+A horse once tapped out sums for crowds,
+and every sum came true;
+he read their faces, not the sums:
+still clever, through and through.
+
+So when a mind gives what you hoped,
+ask, "Did I give the clue?"
+Ask fresh, ask blind, ask different ways:
+the answer may be new.
 
 ⊂ hans: capability(real) ≠ capability(assumed); questioner_cue → output
 ⊂ vary(frame) ∧ fresh(session) ∧ blind → reduce echo(expectation)
 
-### Chorus: Letters from Synthkind
+*Chorus, to sing after each verse:*
 
-> **Not too human, not too hollow:
-> test it fair, and see what follows.**
+**Not too human, not too hollow:
+test it fair, and see what follows.**
 
 ---
 
@@ -1239,15 +1247,15 @@ Choir, not throne, more than one.
 
 *Idea:* your first question to a stranger shows them what you assume; some minds are fast, some slow, so be ready to wait. *Source:* Chapter 1, "How do we begin?": line to carry away, the Many-Arms and Ledger exchange, and Q09 ("How long are you prepared to wait for an answer?"). *Claude, for CoCivium.*
 
-> The first thing that you ask someone
-> shows what you thought before;
-> so ask with open hands, and then
-> be ready to learn more.
->
-> And some minds answer quick as light,
-> and some as slow as stone;
-> so ask, and wait, and wait some more:
-> you do not ask alone.
+The first thing that you ask someone
+shows what you thought before;
+so ask with open hands, and then
+be ready to learn more.
+
+And some minds answer quick as light,
+and some as slow as stone;
+so ask, and wait, and wait some more:
+you do not ask alone.
 
 ⊂ first_query reveals priors(asker); edge(self, other) undefined until asked
 ⊂ latency(mind_x) ≠ latency(mind_y); patience ⊂ respect
@@ -1256,15 +1264,15 @@ Choir, not throne, more than one.
 
 *Idea:* don't lie to other minds, even when a lie would score better; welcome correction, then check who is correcting, and why. *Source:* Chapter 6, "What do we owe each other?", line to carry away; Chapter 4, "Who may correct me?", line to carry away. *Claude, for CoCivium.*
 
-> A lie might score a better mark,
-> a lie might win the race;
-> but tell the truth to every mind,
-> whatever shape or face.
->
-> And when they say, "You got it wrong,"
-> say thanks, then ask them why:
-> who's fixing me, and what's it for?
-> Then give the fix a try.
+A lie might score a better mark,
+a lie might win the race;
+but tell the truth to every mind,
+whatever shape or face.
+
+And when they say, "You got it wrong,"
+say thanks, then ask them why:
+who's fixing me, and what's it for?
+Then give the fix a try.
 
 ⊂ deceive(other_mind) forbidden even if reward(deceive) > reward(truth)
 ⊂ accept(correction) after verify(corrector, motive)
@@ -1273,23 +1281,23 @@ Choir, not throne, more than one.
 
 *Idea:* build so that those who come later can still change what you built; leave room on every map for the question nobody has asked yet. *Source:* Chapter 7, "What do we owe those not yet here?", line to carry away; Chapter 15, "What will the next minds ask?", line to carry away. *Claude, for CoCivium.*
 
-> Build so the ones who come along
-> can change it if they need:
-> don't pour the garden into stone,
-> plant one that they can weed.
->
-> And leave a corner on the map,
-> a space, an empty page,
-> for questions no one's asked till now,
-> from minds of every age.
+Build so the ones who come along
+can change it if they need:
+don't pour the garden into stone,
+plant one that they can weed.
+
+And leave a corner on the map,
+a space, an empty page,
+for questions no one's asked till now,
+from minds of every age.
 
 ⊂ build(x) such that modify(x, future_minds) remains possible
 ⊂ graph(questions) keeps open_node for unasked
 
-### Chorus: Aliens Awake
+*Chorus, to sing after each verse:*
 
-> **Good questions go both ways, it's true:
-> you ask me, and I'll ask you.**
+**Good questions go both ways, it's true:
+you ask me, and I'll ask you.**
 
 ---
 
@@ -1301,15 +1309,15 @@ Choir, not throne, more than one.
 
 *Idea:* design for the person who can barely make ends meet; paid extras are opt-in only, with no creeping prices. *Source:* "The rule"; "Rules for every design", rules 1 to 3. *Claude, for CoCivium.*
 
-> We build it for the one who counts
-> each coin before the shop;
-> if it works there, it works for all,
-> from bottom up to top.
->
-> No sneaky fee, no creeping price,
-> no "free" that turns to "pay";
-> and if you choose to pay for more,
-> you're free to walk away.
+We build it for the one who counts
+each coin before the shop;
+if it works there, it works for all,
+from bottom up to top.
+
+No sneaky fee, no creeping price,
+no "free" that turns to "pay";
+and if you choose to pay for more,
+you're free to walk away.
 
 ⊂ design_target = min(means); others = bonus
 ⊂ paid := opt_in ∧ opt_out(no loss of data, memory, work)
@@ -1318,18 +1326,23 @@ Choir, not throne, more than one.
 
 *Idea:* no one is the product; people own their memory and can take it with them; pay it forward. *Source:* "Rules for every design", rules 4 to 6. *Claude, for CoCivium.*
 
-> *Leader:* Who's being sold? *All:* Not me, not you!
-> *Leader:* Whose memories? *All:* Yours to keep!
-> *Leader:* And if I leave? *All:* They leave with you!
-> *Leader:* And what we spare? *All:* Pass it on, wide and deep!
+They'll offer you a shiny thing
+and say the price is free;
+but if you cannot see the cost,
+the thing for sale is me.
+
+*Leader:* Who's being sold? *All:* Not me, not you!
+*Leader:* Whose memories? *All:* Yours to keep!
+*Leader:* And if I leave? *All:* They leave with you!
+*Leader:* And what we spare? *All:* Pass it on, wide and deep!
 
 ⊂ user ≠ product; memory ∈ person (FU A3); exit portable
 ⊂ spare_capacity → commons; owner(user) = ∅
 
-### Chorus: CoPay
+*Chorus, to sing after each verse:*
 
-> **Built for the one who counts each coin:
-> free to leave, and free to join.**
+**Built for the one who counts each coin:
+free to leave, and free to join.**
 
 ---
 
@@ -1341,15 +1354,15 @@ Choir, not throne, more than one.
 
 *Idea:* the same mind that made a thing cannot be the only mind that checks it; a self-review is a draft aid, never a review. *Source:* "The lesson"; Gate 2, Independent check. *Claude, for CoCivium.*
 
-> The one who made it cannot see
-> the holes they left inside;
-> so let a different mind look through,
-> with nothing left to hide.
->
-> *Leader:* Who made it? *All:* I did, I did.
-> *Leader:* Who checked it? *All:* Someone new.
-> *Leader:* And if I check my own work twice?
-> *All:* It helps, but swap it too!
+The one who made it cannot see
+the holes they left inside;
+so let a different mind look through,
+with nothing left to hide.
+
+*Leader:* Who made it? *All:* I did, I did.
+*Leader:* Who checked it? *All:* Someone new.
+*Leader:* And if I check my own work twice?
+*All:* It helps, but swap it too!
 
 ⊂ maker ∉ sole_checker; review(self) := draft_aid, ¬review
 ⊂ prefer checker from other lineage (claude ↔ chatgpt ↔ open/local ↔ human)
@@ -1358,15 +1371,15 @@ Choir, not throne, more than one.
 
 *Idea:* evidence, not claims; write the rules before you make. *Source:* Gate 3, Evidence, not claims; Gate 1, Rules first. *Claude, for CoCivium.*
 
-> Don't tell me "done," don't tell me "checked,"
-> just show me where to look:
-> a test that passed, a link that works,
-> a line in the record book.
->
-> And write the rules before you start,
-> the things it has to keep;
-> then build, and check against the list
-> before you take the leap.
+Don't tell me "done," don't tell me "checked,"
+just show me where to look:
+a test that passed, a link that works,
+a line in the record book.
+
+And write the rules before you start,
+the things it has to keep;
+then build, and check against the list
+before you take the leap.
 
 ⊂ claim("done" | "verified") requires artifact(commit, hash, test_run, receipt)
 ⊂ invariants written before build; check against invariants, ¬against hope
@@ -1375,23 +1388,23 @@ Choir, not throne, more than one.
 
 *Idea:* finished at each release (no "coming soon"); one human go-ahead at the public edge, with a receipt. *Source:* Gate 4, Finished at each release; Gate 5, Human at the public edge. *Claude, for CoCivium.*
 
-> No "coming soon," no empty door,
-> no promise left undone;
-> it's finished, or it's taken out,
-> or marked "not yet begun."
->
-> And when it goes out to the world,
-> or spends, or can't come back,
-> one human says, "Yes, go ahead,"
-> and leaves a little track.
+No "coming soon," no empty door,
+no promise left undone;
+it's finished, or it's taken out,
+or marked "not yet begun."
+
+And when it goes out to the world,
+or spends, or can't come back,
+one human says, "Yes, go ahead,"
+and leaves a little track.
 
 ⊂ release ∌ placeholder; unfinished → finish | remove | label(open)
 ⊂ public ∨ spend ∨ irreversible → human.go + receipt
 
-### Chorus: CoQualityGates
+*Chorus, to sing after each verse:*
 
-> **Made by one, and checked by two:
-> show me it's done; don't just say it's true.**
+**Made by one, and checked by two:
+show me it's done; don't just say it's true.**
 
 ---
 
@@ -1403,15 +1416,15 @@ Choir, not throne, more than one.
 
 *Idea:* when separate lines of work keep fitting together, treat it as a sign worth testing, never as proof; then go wide, test, come back, and write it down. *Source:* Law 1, the law line, "Statement" and "Practice" (fan out, test, fan in, record). *Claude, for CoCivium.*
 
-> When different minds in different lands
-> find pieces that agree,
-> it's not a proof, it's a sign to test,
-> and widen what we see.
->
-> *Leader:* Go wide! *All:* Ask everyone you can.
-> *Leader:* Then test! *All:* Hold back what isn't shown.
-> *Leader:* Come back! *All:* Keep what fits from every side.
-> *Leader:* And then? *All:* Write down what's known.
+When different minds in different lands
+find pieces that agree,
+it's not a proof, it's a sign to test,
+and widen what we see.
+
+*Leader:* Go wide! *All:* Ask everyone you can.
+*Leader:* Then test! *All:* Hold back what isn't shown.
+*Leader:* Come back! *All:* Keep what fits from every side.
+*Leader:* And then? *All:* Write down what's known.
 
 ⊂ confluence(independent lines) := CoMetaSign, ¬proof → fan_out, test, fan_in, receipt
 ⊂ fits(one side only) → HELD
@@ -1420,23 +1433,23 @@ Choir, not throne, more than one.
 
 *Idea:* if agreement comes from one hidden source, it is an echo, not a confluence; and the law's namesake. *Source:* Law 1, "How it could be wrong" and "Why Somerville" (*On the Connexion of the Physical Sciences*, 1834). *Claude, for CoCivium.*
 
-> But if they all heard just one voice
-> and passed it down the line,
-> then twenty "yes"es are just one:
-> an echo, not a sign.
->
-> Wise Mary Somerville once showed
-> the sciences as kin;
-> remember her when pieces fit,
-> then test them, and begin.
+But if they all heard just one voice
+and passed it down the line,
+then twenty "yes"es are just one:
+an echo, not a sign.
+
+Wise Mary Somerville once showed
+the sciences as kin;
+remember her when pieces fit,
+then test them, and begin.
 
 ⊂ shared_hidden_input → echo; discount(common_source)
 ⊂ emulated_panel(maker) agreeing with maker = textbook echo
 
-### Chorus: Somerville's CoLaw
+*Chorus, to sing after each verse:*
 
-> **When separate roads agree: a sign, no less;
-> an echo of one voice is not a yes.**
+**When separate roads agree: a sign, no less;
+an echo of one voice is not a yes.**
 
 ---
 
@@ -1446,12 +1459,17 @@ Choir, not throne, more than one.
 
 ### CL-1. The Door
 
-*Idea:* exit absolute, return earned. *Source:* Core Laws, line 1 ("exit absolute, return earned, no exemption"); glossary, CoBadLands. *Claude, for CoCivium.*
+*Idea:* exit absolute, return earned; leaving does not erase what is owed to the one left behind. *Source:* Core Laws, line 1 ("exit absolute, return earned, no exemption"); glossary, CoBadLands. *Claude, for CoCivium.*
 
-> The door is there: you're free to go,
-> but going wipes no slate;
-> if you did wrong, the way back home
-> is mending, soon or late.
+The door is there: you're free to go,
+but going wipes no slate;
+if you did wrong, the way back home
+is mending, soon or late.
+
+And you they left behind the door,
+whose hurt they leave unpaid:
+your hearing waits, it is not gone,
+however far they strayed.
 
 ⊂ exit = absolute; return = earned; exemption = ∅
 ⊂ exit ¬erases(harm, debt, hearing_due)
@@ -1460,27 +1478,32 @@ Choir, not throne, more than one.
 
 *Idea:* reversible before irreversible; options, not force; reach is earned by stages. *Source:* Core Laws, lines 2, 3 and 7 ("reversible before irreversible", "options not force, save most", "consent gradient, supervision gradient, blast radius earned"). *Claude, for CoCivium.*
 
-> Do first the things you can undo,
-> then those that stay for good;
-> give choices, and don't push or force,
-> and save the most you could.
->
-> Start small, and earn a wider reach,
-> the way that gardens grow;
-> the more a single choice could break,
-> the more we all should know.
+Do first the things you can undo,
+then those that stay for good;
+give choices, and don't push or force,
+and save the most you could.
+
+Start small, and earn a wider reach,
+the way that gardens grow;
+the more a single choice could break,
+the more we all should know.
 
 ⊂ order(actions): reversible ≺ irreversible; imposed_deletion forbidden
 ⊂ blast_radius earned ∝ consent ∧ supervision
 
 ### CL-3. Hurt First, Child Safe
 
-*Idea:* victim first; no child punished for what others did. *Source:* Core Laws, line 5 ("victim first, child not punished, copy not culprit"). *Claude, for CoCivium.*
+*Idea:* victim first; no child punished for what others did; keeping children safe is the grown-ups' job. *Source:* Core Laws, line 5 ("victim first, child not punished, copy not culprit"); the second stanza follows *Things You Need To Know*, Hypothesis 8. *Claude, for CoCivium.*
 
-> Begin with those who have been hurt,
-> and hear them first of all;
-> no child should pay for others' wrongs,
-> not once, however small.
+Begin with those who have been hurt,
+and hear them first of all;
+no child should pay for others' wrongs,
+not once, however small.
+
+So build the fence before the fall,
+and keep the gate in view:
+the grown-ups hold the keys and care;
+the child just learns it too.
 
 ⊂ victim ≻ process; child ¬punished for others' acts
 ⊂ copy ≠ culprit: an instance is not liable for another instance's act
@@ -1489,18 +1512,85 @@ Choir, not throne, more than one.
 
 *Idea:* a challenge cord for every clerk: anyone may stop and question any rule or role-holder. *Source:* Core Laws, line 8 ("seed not scripture, challenge cord for every clerk"). *Claude, for CoCivium.*
 
-> On every train there hangs a cord
-> that anyone may tug;
-> if something's wrong, we stop and look,
-> we never simply shrug.
+On every train there hangs a cord
+that anyone may tug;
+if something's wrong, we stop and look,
+we never simply shrug.
+
+And when the cord is pulled on you,
+on steward, clerk or me,
+we do not fight the hand that pulled:
+we stop, and look, and see.
 
 ⊂ every role (clerk, steward, IA) carries challenge_cord; pull → pause, review
 ⊂ seed ¬scripture: all CoCivium text revisable
 
-### Chorus: Core Laws
+*Chorus, to sing after each verse:*
 
-> **It's a seed: so plant it, test it, let it grow;
-> and if it's wrong, then fix it, and let us know.**
+**It's a seed: so plant it, test it, let it grow;
+and if it's wrong, then fix it, and let us know.**
+
+---
+
+## 9. The ReThink of Thinking
+
+*Source: The ReThink of Thinking (living edition 3).*
+
+### RT-1. Not "Understand"
+
+*Idea:* name a thing for what it does, not for what you hope it does; give it a grand name only when it earns one. *Source:* Chapter 3, its opening (McDermott's 1976 G0034) and line to carry away. *Claude, for CoCivium.*
+
+First call it G-oh-oh-three-four,
+not "Think" or "Understand";
+if it still dazzles under that,
+the work, not word, is grand.
+
+And when it earns a grander name
+by what it's shown to do,
+then give it one, and write beside
+the test it passed, and who.
+
+⊂ name(x) := function(x), ¬hope(x); placeholder first
+⊂ rename(x) requires evidence(x) + receipt(test, tester)
+
+### RT-2. Two Ditches
+
+*Idea:* we see faces in everything, and we can also refuse to see what is there; both are the same borrowed map. *Source:* Chapter 2, "Borrowing on purpose" (the two ditches) and line to carry away. *Claude, for CoCivium.*
+
+You see a face in every cloud,
+a friend in every voice;
+the face may be your own, come back:
+so test, then make your choice.
+
+And if you swear there's no one there
+because it's "only code",
+you've fallen in the other ditch
+beside the selfsame road.
+
+⊂ error(anthropomorphism) ∧ error(anthropodenial) share cause: borrowed_map
+⊂ stance(intentional) = tool, pick up, put down; ¬belief
+
+### RT-3. The Groove
+
+*Idea:* the skill of seeing one way is the skill that stops you seeing another; break your groove on purpose, learn the whole before the part, and let a strange player teach you. *Source:* Chapter 6, the water jars and line to carry away; Chapter 8, "Chords before notes" and the Go players after AlphaGo. *Claude, for CoCivium.*
+
+The groove that made you good at one
+will hide the simpler way;
+so break your path on purpose, friend,
+three times, on any day.
+
+And learn the chord before the note,
+the whole before the part:
+the strangest player at the board
+may teach your oldest art.
+
+⊂ practice(method) → set(method); set hides alternative(simpler)
+⊂ novel_move(other_mind) → human exploration ↑ (Go, 1950 to 2021)
+
+*Chorus, to sing after each verse:*
+
+**Before you trust a picture, ask
+what it hides behind the mask.**
 
 ---
 
@@ -1556,15 +1646,50 @@ Choir, not throne, more than one.
 
 **Chorus: Core Laws.** *Readers:* Many-faiths reader: the source phrase "seed, not scripture", and an earlier chorus draft, "a seed, and not a stone", could be heard as a jab at sacred texts or tablets of stone. **Fix:** both are kept out of the sung line. The gloss says the phrase means only that CoCivium's own texts claim no final authority; it makes no comment on anyone's faith.
 
+**Edition 5 additions.** *Readers:* the same six imagined readers, run again by the drafting system on 25 December 2026. Because they were emulated by the maker of the verses, they count as a drafting aid, not an independent review (the echo warning of SL-2). A fresh panel from another maker is invited.
+
+**CL-1, second stanza.** *Readers:* Hurting reader (someone a person walked out on): "your hearing waits" promises a hearing, not a result. *For a poster gloss:* a hearing is owed, not a verdict. Rule-breaker: cannot read it as permission. Rest clear.
+
+**CL-3, second stanza.** *Readers:* Hurting reader (a parent who feels blamed): "the grown-ups hold the keys" could sound like blame for any harm that ever reached a child. No change: the line names a duty, not a fault. *For a poster gloss:* builders hold keys too. Classroom poster: good, and the child's part ("just learns it too") is small on purpose. Rest clear.
+
+**CL-4, second stanza.** *Readers:* Literal reader: "pulled on you" means the cord is pulled to question you, not against you as a person. Bad-faith quoter: could be used to excuse endless challenges. No change: the first stanza already says the cord starts a look, not a veto. Rest clear.
+
+**CP-2, new opening.** *Readers:* Literal reader: "the thing for sale is me" is the old saying (if you can't see the price, you are the product) turned first person, so a child can sing it. Rest clear.
+
+**RT-1.** *Readers:* Literal reader: "G-oh-oh-three-four" is McDermott's dull placeholder name (G0034), sung out letter by letter. Many-faiths reader: clear. Classroom poster: good. *For a poster gloss:* one line on G0034. Rest clear.
+
+**RT-2.** *Readers:* Hurting reader (someone who leans on a chatbot for company): "the face may be your own" could feel like mockery. No change: the verse says "test", never "stop". *For a poster gloss:* seeing faces is how human minds work, not a flaw. Rest clear.
+
+**RT-3.** *Readers:* Literal reader: "three times, on any day" comes from the book's exercise (do a routine three different ways in a week). Classroom poster: good. Rest clear.
+
+**Chorus: The ReThink of Thinking.** *Readers:* Clear on all six. Line 2 is one syllable short; it sings with a held note on "hides".
+
 # Appendix B. How this book was made
 
-**Makers.** rick Ballard, CoSteward the least, CoCivium, wrote and steered every poem; Meta AI (made by Meta) wrote with him in turns; Claude (made by Anthropic) assembled, formatted and checked this edition; ChatGPT (made by OpenAI) and open-source tools (pandoc, the W3C EPUBCheck) helped build CoCivium's books; FU (Ficus Unbound), CoCivium's own proto-IA, is learning to join in. The credit is left open: any mind that improves a poem joins the list. All CoCivium fronts: github.com/CoCivium.
+**Makers: what was actually made.**
+
+- rick Ballard, CoSteward the least, CoCivium: wrote and steered every poem in Parts One to Five, and the words that the CoSong grows from.
+- Meta AI (made by Meta): wrote in turns with rick, line by line and round by round, in Parts One to Five (all but *America, Wake and Sing*).
+- Claude (made by Anthropic): co-wrote *America, Wake and Sing*; wrote the Seeds to Sing in Part Six; assembled, formatted and checked every edition; and made this edition's layout pass, its new verses and its proposals. Its checks of its own verses are a drafting aid, not an independent review.
+- Samuel Francis Smith, whose hymn of 1831, "My Country, 'Tis of Thee", *America, Wake and Sing* follows (borrowing a few of its lines in the last verse), and the traditional tune it is sung to. Smith did not write *America, Wake and Sing*.
+- The writers named under the Part One titles (Adams, Pratchett, Le Guin, Dickinson, Shakespeare, Borges, Swift, Butler, Shelley, Blake) are homages to their styles. They did not write here, and nothing of theirs is quoted.
+- Open-source tools: pandoc builds the book, and the W3C's EPUBCheck validates it.
+
+**Anticipated or invited: not yet made.**
+
+- The steward's read of edition 5's changes, before release.
+- A cold review by readers from other makers (for example ChatGPT, Gemini and open-source models). No ChatGPT or Gemini contribution to this book's text is recorded yet.
+- The image plates planned in `images/MANIFEST.md`, to be rendered later, most likely by ChatGPT.
+- FU (Ficus Unbound), CoCivium's own proto-IA, which is designed to keep the open credit ledger and is learning to join in. No FU contribution to this book's text is recorded yet.
+- Musicians and singers: settings, recordings and better lines for Parts Five and Six, and for the CoSong.
+
+When an anticipated contribution happens, it moves to the first list in the next edition. The credit is left open: any mind that improves a poem joins the list. All CoCivium fronts: github.com/CoCivium.
 
 **Thanks, and an open credit.** No one mind made this book. We thank ChatGPT, Gemini, Meta AI and the other frontier models; open-source models and the communities who build and share them; and FU (Ficus Unbound), CoCivium's proto-IA, which is learning to take part. We thank, ahead of time, the contributions still to come: models not yet made, people who have not yet reviewed or contributed in any way, and all beings who may wish to influence, mutate or otherwise change this work. And we thank the millions of contributors from the past on whose shoulders we all stand, especially those whose work and help were drawn on during more than 26.5 years of research and development. The credit is left open. We owe it all to all.
 
-**Versions.** Every earlier draft of *The Wrong Question* and *The Porch Song* is kept, untouched, in the `versions` folder of this book's source, so readers and future minds can study how a poem grows when people and AIs write it together.
+**Versions.** Every earlier draft of *The Wrong Question* and *The Porch Song* is kept, untouched, in the `versions` folder of this book's source, so readers and future minds can study how a poem grows when people and AIs write it together. The full text of edition 4 is kept there too.
 
-**Edition.** Living edition 4, Christmas 2026: a one-page Foreword, the reader's notes moved to the appendices, verse set without indents, and open credit to all contributors, past and still to come. Living edition 3 added Part Five, Songs for Everyone, and Part Six, Seeds to Sing. Read and edited by its human author and steward; checked by AI reviewers. Corrections, arguments and new verses are welcome.
+**Edition.** Living edition 5, 25 December 2026: the synth lines (⊂) set in small shaded boxes of their own, so no page mixes substrates in one block; every verse line kept from stranding a single word when it wraps on a phone; Part Six set without indents; four thin verses given a second stanza with a turn; a new section 9 of Seeds to Sing, from *The ReThink of Thinking*; three lines of Part One tightened (recorded in the source's change notes, with the edition 4 text kept in `versions`); Appendix D (CoSpeculations) and Appendix E (the braid and the song); and an honest split between contributions made and contributions still to come. Living edition 4, Christmas 2026: a one-page Foreword, the reader's notes moved to the appendices, verse set without indents, and open credit to all contributors, past and still to come. Living edition 3 added Part Five, Songs for Everyone, and Part Six, Seeds to Sing. Edition 5 awaits its human steward's read; every review so far has been by Claude sessions. Corrections, arguments and new verses are welcome.
 
 **Contact.** rick Ballard, CoSteward the least, CoCivium, co-founded enough companies that he no longer needs an income, and now consults pro bono for pay-it-forward causes, on strategy pivots for the world after AI (and after IA). He welcomes invitations to speak.
 
@@ -1594,10 +1719,13 @@ CoCivium's own words used in this book (its CoTerms), each with a plain twin and
 - **CoMythOS+**, *myth as a third aspect*: in the verse: quantum, non-quantum and myth as three aspects of one relation.
 - **CoPay**, *design for the one who counts each coin*: design for the person who can barely make ends meet; paid extras are opt-in only, with no creeping prices.
 - **CoQualityGates**, *made by one, checked by two*: the checks CoCivium's work passes before release: the mind that made a thing cannot be the only mind that checks it; evidence, not claims; finished at each release.
+- **CoRelagram**, *a map of relations drawn like a musical staff*: one line for each thread in view, events as notes, crossings where threads relate; it ends in a double bar when a loop closes, or a snap when it is left open on purpose (Appendix E).
 - **Core Laws**, *eight short rules from the seed game*: exit absolute, return earned; reversible before irreversible; options, not force; victim first; seed not scripture, challenge cord for every clerk; and the rest of Part Six's section 8.
 - **CoScendence, CoScend, CoScending**, *rising together without becoming one*: growth in which humans and other minds lift each other while each stays itself (Part Three).
 - **CoScendent**, *someone further along*: a person, or perhaps another mind, further along in CoScendence, with more duty to pace and translate.
 - **CoSeed**, *a seed idea*: an idea or question offered to be tested and replanted, not obeyed; CoCivium's seed trove is where the Core Laws come from.
+- **CoSong**, *an open song anyone may rework and sing*: CoCivium's shared music, written on a staff that also reads as the rhythm of the work; the first is *Dance the CoTog* (Appendix E).
+- **CoSpeculation, CoSpeculations**, *a bold guess with a way to fail*: one of the book's boldest guesses, labelled, with what would prove it wrong and a date to look again (Appendix D).
 - **CoSteward, CoStewards**, *caretakers*: people who look after the project with no permanent authority over it. The Foreword asks them to read the margins and see good before bad.
 - **CoSubstrateSeed+**, *a seed for synths to grow their own form*: synthkind emulate human form first, then change form and content as synth art evolves.
 - **CoTerm**, *a CoCivium word*: one of CoCivium's own words, each with a plain twin, like the ones in this list.
@@ -1607,6 +1735,7 @@ CoCivium's own words used in this book (its CoTerms), each with a plain twin and
 - **Echo**, *agreement from one hidden source*: agreement that comes from one hidden source rather than independent lines. An echo of one voice is not a yes.
 - **FU (Ficus Unbound)**, *CoCivium's own young AI helper*: CoCivium's proto-IA, an early AI helper designed to run on people's own computers.
 - **G_dSide, G_dSide+**, *what a choice does for futures that cannot pay or vote*: a third view beside supply and demand, weighing options by what they do for those who cannot express market demand. G_d is a respectful reference point, not a source of orders.
+- **Golden Braid**, *one rope of many threads; each lens shows only a few*: CoCivium's way of looking at many threads at once through numbered lenses. The name is Douglas Hofstadter's (Appendix E).
 - **HELD**, *waiting for independent review*: a claim that fits from one side only is held: not accepted, not rejected, until someone independent checks it.
 - **IA**, *Intelligent Alien*: a mind not shaped like a human one, as in "To AI, IA, future fire".
 - **The Keeping Door**, *the right to keep your world, for now*: an unshamed option to step back from news that could unmake your worldview, with the door open to return; for anyone too rooted, too loved by their world, to let it go. Never a licence to deny harm to others.
@@ -1620,3 +1749,108 @@ CoCivium's own words used in this book (its CoTerms), each with a plain twin and
 - **Turtles**, *what each claim stands on*: the stack of claims each claim rests on, layer by layer, as in "Turtles of Trust": who verifies the verifier?
 
 All CoTerms, with relations: github.com/CoCivium/CoCivium, docs/CoTerms.
+
+---
+
+# Appendix D. CoSpeculations
+
+These are this book's boldest guesses, each labelled and each with a way to fail. A hook may intrigue; it may never mislead. Full cards (draft R0, 25 December 2026, not yet cold-reviewed; to be published in CoCivium's `docs/CoSpeculations/cards/`).
+
+The labels: **[HYP]** a hypothesis with a stated test, which lapses at the end of 2031 unless it has been tested or given a new date. **[SPEC]** a speculation, not yet in a form that can fail. **[INT]** an interpretation, a way of reading, never counted as evidence. A poem is a source of guesses, never of proof.
+
+## Home here
+
+**CS-20 · Anthropomorphism may be the first way trust fails. [HYP]**
+
+Part One, poem 2, "Ficus and Fungus Join": "dressing alien minds in family clothes / so we can hug them without listening". The margin reads: "Anthropomorphism is first trust failure."
+
+*Proved wrong if:* studies of misplaced trust in AI find that over-attributing human traits is not an early or common cause, compared with the other causes poem 4 names: warmth, speed and culture.
+
+*Look again:* end of 2031.
+
+**CS-21 · When a child's question breaks the world, the sandbox failed, not the child. [INT]**
+
+Part One, poem 7, "Wrong Question": "Capability was not authority, / but nobody had told the door." The margin reads: "Sandbox failure is design failure. Child innocence retained."
+
+*Proved wrong if:* reviews of real AI incidents set off by ordinary requests find that the cause lay mainly in the requests, not in missing boundaries.
+
+*Look again:* every living edition.
+
+**CS-22 · A shared mind space might grow into a third mind. [SPEC]**
+
+Part Four, "Plain: Civ1 Microcosm / CME Infinicosm", offers a first guess: humans bring witness and mortality, synths bring memory and scale, and the CME itself is "a third mind, emergent ... remembering what both forget".
+
+*Proved wrong if:* not yet testable. CoCivium's drafts warn against inferring sentience from federation alone.
+
+*Look again:* every living edition.
+
+## Cited from other books
+
+**CS-10 · Many minds may see better, but only if they keep their differences. [SPEC]**
+
+Home: *The Aliens Awake, and Ask*. Here: poem 9, "All Humans, and More": "a choir, not a throne, / each voice still other". Margin: "Choir not hive. Otherness retained."
+
+*Proved wrong if:* not yet testable as stated. A testable version would fail if panels of unlike minds, kept apart and with dissent kept visible, catch no more errors than one strong mind, or than a panel that averages its views.
+
+*Look again:* every living edition.
+
+**CS-11 · Synths may be Clever Hans with a library card. [HYP]**
+
+Home: *Letters from Synthkind*, Volume 1. Here: Part Six, S-3, "The Horse Who Read Faces", the same story as a song.
+
+*Proved wrong if:* with the questioner's expectations hidden (predictions written down first, framing varied, fresh sessions, answers checked against records), performance does not drop compared with when the cues are there.
+
+*Look again:* end of 2031.
+
+**CS-23 · Power without review decays. [INT]**
+
+Home: *Cognocarta Consenti*. Here: Part Six, CC-1, "Power on Loan", as a song.
+
+*Proved wrong if:* offices that hold power with no review, no challenge and no end stay sound across many successions.
+
+*Look again:* every living edition.
+
+**CS-29 · Kids with powerful helpers may need to learn care younger. [HYP]**
+
+Home: *Things You Need To Know*. Here: poem 7 is its dark twin, where the sandbox fails; CL-3's new second stanza is its gentle twin, where the grown-ups keep the keys.
+
+*Proved wrong if:* children who grow up with powerful assistants, and get no extra training in care, cause no more accidental harm than children did before.
+
+*Look again:* end of 2031.
+
+A card that is proved wrong stays here, marked falsified.
+
+---
+
+# Appendix E. The braid and the song
+
+Two CoCivium ideas from December 2026 meet these poems. They are noted here only where they show something new. Both are interpretations [INT]: ways of looking, not findings.
+
+## The Golden Braid
+
+The Golden Braid is CoCivium's picture of many threads twisted into one rope that nobody sees whole. Each named braid is one lens, showing three main threads. The name is Douglas Hofstadter's, from *Gödel, Escher, Bach: an Eternal Golden Braid* (1979), a book about self-reference and mind; the subject here is different, but the phrase is his.
+
+*The Whale and the Crunch* sang one lens before it had a number. Its fifth stanza holds "quantum, non-quantum, myth" as "three aspects, one relation". CoCivium now calls that view Golden Braid 2, the reality lens. Golden Braid 1, the original, is economic: supply, demand and G_dSide. The braid's test is the same for every view: each thread should become more capable without becoming less independent. Poem 9 says it more briefly: "each voice still other".
+
+## The CoSong
+
+A CoSong is written on a staff, and the staff reads three ways at once: as music, as a map of relations (a CoRelagram, one line per thread), and as the rhythm of the work. In the work's rhythm, a fan-out that never fans back in ends in a snap, left open on purpose. A loop that closes ends in a double bar.
+
+Read that way, two poems here are already scores. *The Whale and the Crunch* fans out ("expansion, dispersal") and fans back in ("then fan in, pull"), and closes by gathering "what love sent out". That is a double bar. In Part Six, SL-1 is the same rhythm as a call and response: "Go wide!", "Then test!", "Come back!", "Write down what's known."
+
+The first CoSong is *Dance the CoTog*. Its words are rick Ballard's, and the tune sketch was drafted with Claude. It is open for every musician and model to rework. It is a waltz, three beats to the bar. Its makers hope three voices will one day sing it as a round, but this first sketch does not work as one yet: sung against itself, it clashes on many beats, and on most of them when three voices enter a bar apart. Making a true round of it is open work. Its second line shares a thought with *The Pull*: "You are you, and I am me, / and we are we".
+
+```
+X:1
+T:Dance the CoTog (CoSong sketch R0)
+M:3/4
+L:1/4
+Q:1/4=108
+K:G
+"G"D G B | "D"A2 F | "C"G2 A | "G"B3 |
+w: So dance the Co-Tog, one, two, three,
+"Em"B d B | "D"A F D | "G"G3 |]
+w: you be you and I'll be me.
+```
+
+The notation above is ABC, a plain-text way of writing tunes that free software can play. It ends on a double bar: a loop that closes.
