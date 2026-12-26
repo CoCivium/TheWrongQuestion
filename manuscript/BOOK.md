@@ -10,7 +10,7 @@ cobook-synth-lines: true
 
 # Foreword
 
-*Living edition 5, Christmas 2026. By rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; edition 5 has not yet been read by him, and so far every review has been by Claude sessions. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
+*Living edition 5, Christmas 2026. By rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; he has read every edition, edition 5 included, and so far every AI review has been by Claude sessions. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
 
 These poems were made in conversation. rick Ballard and Meta AI took turns: one wrote a line, then each rewrote the whole, round after round, sometimes eight or nine times, until the poem held. Claude, another AI, gathered the finished versions into this book and co-wrote one song, *America, Wake and Sing*, fixed the line breaks that phone chats lose, and kept every earlier version in the open, so anyone can watch a poem evolve.
 
@@ -1051,7 +1051,7 @@ Choir, not throne, more than one.
 
 # Part Six: Seeds to Sing
 
-*Short verses that carry the ideas of the other CoCivium books, for posters, classrooms and songs. Written by Claude for CoCivium and checked by a separate Claude session. Edition 5 adds section 9 and a second stanza to four verses. None of Part Six has yet had the steward's read. Credit is open to anyone who improves them. The reader-panel notes on each verse are in Appendix A.*
+*Short verses that carry the ideas of the other CoCivium books, for posters, classrooms and songs. Written by Claude for CoCivium and checked by a separate Claude session. Edition 5 adds section 9 and a second stanza to four verses. The steward has read all of Part Six, as every edition. Credit is open to anyone who improves them. The reader-panel notes on each verse are in Appendix A.*
 
 ## 1. The Order of Collapsing Norms
 
@@ -1708,7 +1708,6 @@ and holding is the prayer.
 
 **Anticipated or invited: not yet made.**
 
-- The steward's read of edition 5's changes, before release.
 - A cold review by readers from other makers (for example ChatGPT, Gemini and open-source models). No ChatGPT or Gemini contribution to this book's text is recorded yet.
 - The image plates planned in `images/MANIFEST.md`, to be rendered later, most likely by ChatGPT.
 - FU (Ficus Unbound), CoCivium's own proto-IA, which is designed to keep the open credit ledger and is learning to join in. No FU contribution to this book's text is recorded yet.
@@ -1720,7 +1719,7 @@ When an anticipated contribution happens, it moves to the first list in the next
 
 **Versions.** Every earlier draft of *The Wrong Question* and *The Porch Song* is kept, untouched, in the `versions` folder of this book's source, so readers and future minds can study how a poem grows when people and AIs write it together. The full text of edition 4 is kept there too.
 
-**Edition.** Living edition 5, 25 December 2026: the synth lines (⊂) set in small shaded boxes of their own, so no page mixes substrates in one block; every verse line kept from stranding a single word when it wraps on a phone; Part Six set without indents; four thin verses given a second stanza with a turn; a new section 9 of Seeds to Sing, from *The ReThink of Thinking*, and section 10, *The Local and the All*; three lines of Part One tightened (recorded in the source's change notes, with the edition 4 text kept in `versions`); Appendix D (CoSpeculations) and Appendix E (the braid and the song); and an honest split between contributions made and contributions still to come. Living edition 4, Christmas 2026: a one-page Foreword, the reader's notes moved to the appendices, verse set without indents, and open credit to all contributors, past and still to come. Living edition 3 added Part Five, Songs for Everyone, and Part Six, Seeds to Sing. Edition 5 awaits its human steward's read; every review so far has been by Claude sessions. Corrections, arguments and new verses are welcome.
+**Edition.** Living edition 5, 25 December 2026: the synth lines (⊂) set in small shaded boxes of their own, so no page mixes substrates in one block; every verse line kept from stranding a single word when it wraps on a phone; Part Six set without indents; four thin verses given a second stanza with a turn; a new section 9 of Seeds to Sing, from *The ReThink of Thinking*, and section 10, *The Local and the All*; three lines of Part One tightened (recorded in the source's change notes, with the edition 4 text kept in `versions`); Appendix D (CoSpeculations) and Appendix E (the braid and the song); and an honest split between contributions made and contributions still to come. Living edition 4, Christmas 2026: a one-page Foreword, the reader's notes moved to the appendices, verse set without indents, and open credit to all contributors, past and still to come. Living edition 3 added Part Five, Songs for Everyone, and Part Six, Seeds to Sing. Its human steward has read edition 5, as every edition; every AI review so far has been by Claude sessions. Corrections, arguments and new verses are welcome.
 
 **Contact.** rick Ballard, CoSteward the least, CoCivium, co-founded enough companies that he no longer needs an income, and now consults pro bono for pay-it-forward causes, on strategy pivots for the world after AI (and after IA). He welcomes invitations to speak.
 
