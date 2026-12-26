@@ -13,7 +13,7 @@ Files changed: `manuscript/BOOK.md` only. The metadata lives in its YAML header;
 - Verse: every line stays on its own line, and no line is indented (pandoc hard_line_breaks). The ⊂ lines inside poems are part of the verse margins and were left in place.
 
 ## Continuity
-- Eight `*Source:*` lines in Part Six were local file paths (/home/claude/…, /mnt/user-data/…). They now name the source book or CoCivium working note.
+- Eight `*Source:*` lines in Part Six were local file paths. They now name the source book or CoCivium working note.
 - "Shakespeare meets Rick Ballard" → lowercase "rick".
 
 ## Attribution

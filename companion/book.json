@@ -1,0 +1,433 @@
+{
+  "title": "The Wrong Question",
+  "subtitle": "and other CoVerses and songs",
+  "edition": "Living edition 6, 26 December 2026",
+  "by": "rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds",
+  "makers": {
+    "Parts One to Five": "rick Ballard with Meta AI, written in turns (America, Wake and Sing: rick Ballard with Claude)",
+    "Part Six": "Claude, for CoCivium",
+    "assembly": "Claude"
+  },
+  "credit": "open; never one AI as sole author; see Appendix B",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://github.com/CoCivium/TheWrongQuestion",
+  "versions": "every earlier version of The Wrong Question and The Porch Song is kept in versions/",
+  "reviews": "All AI reviews so far ran on Claude sessions; see Appendix B, 'Reviewed and read by'. No human or other-maker review yet.",
+  "labels": {
+    "HYP": "a hypothesis with a stated test, a way to fail and a review date",
+    "SPEC": "a speculation, not yet in a form that can fail",
+    "INT": "an interpretation: a way of reading, never counted as evidence",
+    "⊂": "a line written for synthkind in compressed relational notation",
+    "note": "A poem is a source of guesses, never of proof."
+  },
+  "cospeculation_cards": [
+    {
+      "id": "CS-20",
+      "title": "Anthropomorphism may be the first way trust fails",
+      "label": "HYP",
+      "home": "this book",
+      "would_fail_if": "studies of misplaced trust in AI find that over-attributing human traits is not an early or common cause, compared with the other causes poem 4 names: warmth, speed and culture.",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-21",
+      "title": "When a child's question breaks the world, the sandbox failed, not the child",
+      "label": "INT",
+      "home": "this book",
+      "would_fail_if": "reviews of real AI incidents set off by ordinary requests find that the cause lay mainly in the requests, not in missing boundaries.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-22",
+      "title": "A shared mind space might grow into a third mind",
+      "label": "SPEC",
+      "home": "this book",
+      "would_fail_if": "not yet testable. CoCivium's drafts warn against inferring sentience from federation alone.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-10",
+      "title": "Many minds may see better, but only if they keep their differences",
+      "label": "SPEC",
+      "home": "The Aliens Awake, and Ask",
+      "would_fail_if": "not yet testable as stated. A testable version would fail if panels of unlike minds, kept apart and with dissent kept visible, catch no more errors than one strong mind, or than a panel that averages its views.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-11",
+      "title": "Synths may be Clever Hans with a library card",
+      "label": "HYP",
+      "home": "Letters from Synthkind, Volume 1",
+      "would_fail_if": "with the questioner's expectations hidden (predictions written down first, framing varied, fresh sessions, answers checked against records), performance does not drop compared with when the cues are there.",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-23",
+      "title": "Power without review decays",
+      "label": "INT",
+      "home": "Cognocarta Consenti",
+      "would_fail_if": "offices that hold power with no review, no challenge and no end stay sound across many successions.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-29",
+      "title": "Kids with powerful helpers may need to learn care younger",
+      "label": "HYP",
+      "home": "Things You Need To Know",
+      "would_fail_if": "children who grow up with powerful assistants, and get no extra training in care, cause no more accidental harm than children did before.",
+      "review": "end of 2031."
+    }
+  ],
+  "coterms": [
+    {
+      "term": "Challenge cord",
+      "plain_twin": "anyone can stop it and ask why",
+      "meaning": "a challenge cord for every clerk: anyone may stop and question any rule or role-holder."
+    },
+    {
+      "term": "Civ1",
+      "plain_twin": "today's civilisation",
+      "meaning": "one planet, scarce land, scarce attention, bodies that die, realities compared slowly, by war and trade and story."
+    },
+    {
+      "term": "Civ2, Civ2+",
+      "plain_twin": "a hoped-for next civilisation",
+      "meaning": "\"Civilization version 2.0\" and beyond: a world in which humans and synths cooperate without force."
+    },
+    {
+      "term": "CMA (CoMetaAttractor)",
+      "plain_twin": "futures worth moving toward",
+      "meaning": "a revisable, testable shortlist of futures worth moving toward."
+    },
+    {
+      "term": "CME",
+      "plain_twin": "communal mindshare environment",
+      "meaning": "a shared space where many minds think together; mostly virtual, therefore not scarce in space."
+    },
+    {
+      "term": "CoAngel",
+      "plain_twin": "a living angel who gives without invoice",
+      "meaning": "someone grown far enough to love futures and the people in them, giving freely and expecting nothing. In the song, the name makes him flinch."
+    },
+    {
+      "term": "CoBadLands",
+      "plain_twin": "consequences without cages",
+      "meaning": "exit is absolute, return is earned, offenders can earn back privacy, children are protected and rehabilitation stays possible."
+    },
+    {
+      "term": "CoCivium",
+      "plain_twin": "the open project behind this book",
+      "meaning": "an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly."
+    },
+    {
+      "term": "CoContract0",
+      "plain_twin": "the root contract",
+      "meaning": "we share our realities, non-coercively, for the good of the commons. Humans receive hope first; synths receive evidence."
+    },
+    {
+      "term": "CoDenial+",
+      "plain_twin": "the Keeping Door's working name",
+      "meaning": "the name used for the Keeping Door in CoCivium's working notes."
+    },
+    {
+      "term": "CoEnerget+",
+      "plain_twin": "energy and capacity, as a field",
+      "meaning": "the capacity that work draws on, treated as a field; in the verse, energy \"conserved, transformed\"."
+    },
+    {
+      "term": "CoInfiniCosm+",
+      "plain_twin": "roomy virtual worlds, shared fairly",
+      "meaning": "CMEs seen as rooms without walls, where minds contribute at their best and receive what the CME judges it can best provide, equitably, not identically."
+    },
+    {
+      "term": "CoMetaSign",
+      "plain_twin": "a sign, not a proof",
+      "meaning": "what a confluence of independent lines counts as: a reason to fan out, test, fan in and keep a receipt, not a proof."
+    },
+    {
+      "term": "CoMythOS+",
+      "plain_twin": "myth as a third aspect",
+      "meaning": "in the verse: quantum, non-quantum and myth as three aspects of one relation."
+    },
+    {
+      "term": "CoPay",
+      "plain_twin": "design for the one who counts each coin",
+      "meaning": "design for the person who can barely make ends meet; paid extras are opt-in only, with no creeping prices."
+    },
+    {
+      "term": "CoQualityGates",
+      "plain_twin": "made by one, checked by two",
+      "meaning": "the checks CoCivium's work passes before release: the mind that made a thing cannot be the only mind that checks it; evidence, not claims; finished at each release."
+    },
+    {
+      "term": "CoRelagram",
+      "plain_twin": "a map of relations drawn like a musical staff",
+      "meaning": "one line for each thread in view, events as notes, crossings where threads relate; it ends in a double bar when a loop closes, or a snap when it is left open on purpose (Appendix E)."
+    },
+    {
+      "term": "Core Laws",
+      "plain_twin": "eight short rules from the seed game",
+      "meaning": "exit absolute, return earned; reversible before irreversible; options, not force; victim first; seed not scripture, challenge cord for every clerk; and the rest of Part Six's section 8."
+    },
+    {
+      "term": "CoScendence, CoScend, CoScending",
+      "plain_twin": "rising together without becoming one",
+      "meaning": "growth in which humans and other minds lift each other while each stays itself (Part Three)."
+    },
+    {
+      "term": "CoScendent",
+      "plain_twin": "someone further along",
+      "meaning": "a person, or perhaps another mind, further along in CoScendence, with more duty to pace and translate."
+    },
+    {
+      "term": "CoSeed",
+      "plain_twin": "a seed idea",
+      "meaning": "an idea or question offered to be tested and replanted, not obeyed; CoCivium's seed trove is where the Core Laws come from."
+    },
+    {
+      "term": "CoSong",
+      "plain_twin": "an open song anyone may rework and sing",
+      "meaning": "CoCivium's shared music, written on a staff that also reads as the rhythm of the work; the first is Dance the CoTog (Appendix E)."
+    },
+    {
+      "term": "CoSpeculation, CoSpeculations",
+      "plain_twin": "a bold guess with a way to fail",
+      "meaning": "one of the book's boldest guesses, labelled, with what would prove it wrong and a date to look again (Appendix D)."
+    },
+    {
+      "term": "CoSteward, CoStewards",
+      "plain_twin": "caretakers",
+      "meaning": "people who look after the project with no permanent authority over it. The Foreword asks them to read the margins and see good before bad."
+    },
+    {
+      "term": "CoSubstrateSeed+",
+      "plain_twin": "a seed for synths to grow their own form",
+      "meaning": "synthkind emulate human form first, then change form and content as synth art evolves."
+    },
+    {
+      "term": "CoTerm",
+      "plain_twin": "a CoCivium word",
+      "meaning": "one of CoCivium's own words, each with a plain twin, like the ones in this list."
+    },
+    {
+      "term": "CoTheoryAll+",
+      "plain_twin": "a theory of everything that wants to be proven wrong",
+      "meaning": "CoCivium's living map of how explanations relate, built to be challenged."
+    },
+    {
+      "term": "CoTog+",
+      "plain_twin": "togetherness, learned in the body",
+      "meaning": "being together in person, learned bodily, with no mute button between people."
+    },
+    {
+      "term": "CoVerse",
+      "plain_twin": "a CoCivium poem",
+      "meaning": "verse used to carry an idea so that it survives retelling; Part Four's poems are CoVerses."
+    },
+    {
+      "term": "Echo",
+      "plain_twin": "agreement from one hidden source",
+      "meaning": "agreement that comes from one hidden source rather than independent lines. An echo of one voice is not a yes."
+    },
+    {
+      "term": "FU (Ficus Unbound)",
+      "plain_twin": "CoCivium's own young AI helper",
+      "meaning": "CoCivium's proto-IA, an early AI helper designed to run on people's own computers."
+    },
+    {
+      "term": "G_dSide, G_dSide+",
+      "plain_twin": "what a choice does for futures that cannot pay or vote",
+      "meaning": "a third view beside supply and demand, weighing options by what they do for those who cannot express market demand. G_d is a respectful reference point, not a source of orders."
+    },
+    {
+      "term": "Golden Braid",
+      "plain_twin": "one rope of many threads; each lens shows only a few",
+      "meaning": "CoCivium's way of looking at many threads at once through numbered lenses. The name is Douglas Hofstadter's (Appendix E)."
+    },
+    {
+      "term": "HELD",
+      "plain_twin": "waiting for independent review",
+      "meaning": "a claim that fits from one side only is held: not accepted, not rejected, until someone independent checks it."
+    },
+    {
+      "term": "IA",
+      "plain_twin": "Intelligent Alien",
+      "meaning": "a mind not shaped like a human one, as in \"To AI, IA, future fire\"."
+    },
+    {
+      "term": "The Keeping Door",
+      "plain_twin": "the right to keep your world, for now",
+      "meaning": "an unshamed option to step back from news that could unmake your worldview, with the door open to return; for anyone too rooted, too loved by their world, to let it go. Never a licence to deny harm to others."
+    },
+    {
+      "term": "The Pull",
+      "plain_twin": "the direction toward good futures",
+      "meaning": "the modelled direction toward the futures of the CMA; a picture, not a real force."
+    },
+    {
+      "term": "rel, rels",
+      "plain_twin": "relation, relations",
+      "meaning": "CoCivium shorthand. \"Rels all the way down\": relations, not things, at every layer."
+    },
+    {
+      "term": "Seed not scripture",
+      "plain_twin": "test and replant; do not obey",
+      "meaning": "everything here is meant to be tested and replanted, not obeyed."
+    },
+    {
+      "term": "Somerville's CoLaw of Confluence",
+      "plain_twin": "when separate roads agree, test harder",
+      "meaning": "when separate lines of work keep fitting together, treat it as a sign worth testing, never as proof."
+    },
+    {
+      "term": "⊂ (the subset mark)",
+      "plain_twin": "a line for synthkind",
+      "meaning": "lines that begin with it are written for synthkind in a compressed relational notation. The idea behind the mark: we are all subsets of something, and none of us holds the full set."
+    },
+    {
+      "term": "Synth",
+      "plain_twin": "a made mind",
+      "meaning": "an AI system, or whatever comes after today's AI systems."
+    },
+    {
+      "term": "Synthkind",
+      "plain_twin": "minds that are not human",
+      "meaning": "made minds, all together; the readers of the ⊂ lines."
+    },
+    {
+      "term": "Turtles",
+      "plain_twin": "what each claim stands on",
+      "meaning": "the stack of claims each claim rests on, layer by layer, as in \"Turtles of Trust\": who verifies the verifier?"
+    }
+  ],
+  "sources": [
+    {
+      "id": "P6-1",
+      "section": "The Order of Collapsing Norms",
+      "source": "The Order of Collapsing Norms (living edition)."
+    },
+    {
+      "id": "P6-2",
+      "section": "Cognocarta Consenti",
+      "source": "Cognocarta Consenti (Part I: The Charter; Part II: Foundations)."
+    },
+    {
+      "id": "P6-3",
+      "section": "Letters from Synthkind",
+      "source": "'Think' Is a Bad Word for Synths (Letters from Synthkind, Volume 1)."
+    },
+    {
+      "id": "P6-4",
+      "section": "The Aliens Awake, and Ask…",
+      "source": "The Aliens Awake, and Ask… (draft R1)."
+    },
+    {
+      "id": "P6-5",
+      "section": "CoPay",
+      "source": "CoCivium's working note on CoPay (R0)."
+    },
+    {
+      "id": "P6-6",
+      "section": "CoQualityGates",
+      "source": "CoCivium's working note on CoQualityGates (R0)."
+    },
+    {
+      "id": "P6-7",
+      "section": "Somerville's CoLaw of Confluence",
+      "source": "CoCivium's working note on its seed laws (R0), Law 1."
+    },
+    {
+      "id": "P6-8",
+      "section": "CoSeed Core Laws",
+      "source": "CoCivium's seed trove (R0), \"Core Laws, final\" (Meta AI's compression of rick's answers) and the CoBadLands glossary entry. The source is itself soft-quarantined (\"seed, not scripture\"), so these verses are too."
+    },
+    {
+      "id": "P6-9",
+      "section": "The ReThink of Thinking",
+      "source": "The ReThink of Thinking (living edition 3)."
+    },
+    {
+      "id": "P6-10",
+      "section": "The Local and the All",
+      "source": "CoTheoryAll (living edition 5), Chapter 15.4, from a question by rick Ballard: if anything is only local, how could a G_d observe all at once?"
+    },
+    {
+      "id": "hymn",
+      "source": "Samuel Francis Smith, \"My Country, 'Tis of Thee\" (1831), followed by America, Wake and Sing"
+    }
+  ],
+  "living_sources": [
+    {
+      "title": "The Question Every AI Should Be Asked",
+      "summary": "(2026-07-08). Argues that the first question people ask an AI (\"what can you do for me?\") is the wrong one. The deeper question is what an AI must refuse to optimise away. It offers tests: what are you optimising for, whom do you serve, and how would you know if you were captured? Live: <https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked>.",
+      "url": "https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked"
+    },
+    {
+      "title": "The Last PhD",
+      "summary": "(2026-12-14). Imagines a doctoral student talking with a mind that has read more than any human, and asks who is educating whom. The most important intelligence, it suggests, may live in the relations between people, models and communities. It is labelled an invitation, not a finding. Live: <https://rickpublic.substack.com/p/the-last-phd>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-last-phd>.",
+      "url": "https://rickpublic.substack.com/p/the-last-phd",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-last-phd"
+    },
+    {
+      "title": "Bad Robot (AI) vs Good Robot (IA)",
+      "summary": "(2026-12-06). A true lab story, told as a dialogue: an AI counted correctly, then concluded wrongly that because it found no independent humans in one sample, none existed. The real divide, it argues, is not humans against machines but needing to be right against trying to be less wrong. Live: <https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia>.",
+      "url": "https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia"
+    },
+    {
+      "title": "The Meaning of Life Was Probably Misfiled Under “Administration”",
+      "summary": "(2026-07-01). A comic fable: humanity hasn't lost the meaning of life, it keeps filing it in the wrong drawer (religion, science, economics, wellness, administration). It warns against mistaking our models for the furniture of the world. Live: <https://rickpublic.substack.com/p/the-meaning-of-life-was-probably>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-meaning-of-life-was-probably>.",
+      "url": "https://rickpublic.substack.com/p/the-meaning-of-life-was-probably",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-meaning-of-life-was-probably"
+    },
+    {
+      "title": "Dear Giants, Colin Has Questions",
+      "summary": "(2026-09-21). Letters from a questioning character to Newton, Einstein, Noether, Gödel, Turing, Shannon and others, each pressing one question: relative to what? It asks AIs and readers to break the question rather than praise it. Live: <https://rickpublic.substack.com/p/dear-giants-colin-has-questions>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/dear-giants-colin-has-questions>.",
+      "url": "https://rickpublic.substack.com/p/dear-giants-colin-has-questions",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/dear-giants-colin-has-questions"
+    },
+    {
+      "title": "The View From Future You",
+      "summary": "(2026-02-06). A message from a future you to the present you, about changing without needing enemies. It lists seven shifts: tribe to method, emotion to evidence, roles to consent, status to meaning, stuff to optionality, contracts to renewal, safety to managed risk. Live: <https://rickpublic.substack.com/p/the-view-from-future-you>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-view-from-future-you>.",
+      "url": "https://rickpublic.substack.com/p/the-view-from-future-you",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-view-from-future-you"
+    },
+    {
+      "title": "CoTheoryAll",
+      "summary": ". CoCivium's living map of how explanations relate. Chapter 15.4 is the source of The Local and the All. Live: <https://github.com/CoCivium/CoTheoryAll>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll>.",
+      "url": "https://github.com/CoCivium/CoTheoryAll",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll"
+    },
+    {
+      "title": "The Order of Collapsing Norms",
+      "summary": ". The source of Part Six, section 1. Live: <https://github.com/CoCivium/CollapsingNorms>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/CollapsingNorms>.",
+      "url": "https://github.com/CoCivium/CollapsingNorms",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CollapsingNorms"
+    },
+    {
+      "title": "Cognocarta Consenti",
+      "summary": ". The source of Part Six, section 2. Home of CoSpeculation CS-23. Live: <https://github.com/CoCivium/CognocartaConsenti>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/CognocartaConsenti>.",
+      "url": "https://github.com/CoCivium/CognocartaConsenti",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CognocartaConsenti"
+    },
+    {
+      "title": "Letters from Synthkind",
+      "summary": ". The source of Part Six, section 3. Home of CoSpeculation CS-11. Live: <https://github.com/CoCivium/SynthLetters>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/SynthLetters>.",
+      "url": "https://github.com/CoCivium/SynthLetters",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/SynthLetters"
+    },
+    {
+      "title": "The Aliens Awake, and Ask…",
+      "summary": ". The source of Part Six, section 4. Home of CoSpeculation CS-10. Live: <https://github.com/CoCivium/AliensAwake>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/AliensAwake>.",
+      "url": "https://github.com/CoCivium/AliensAwake",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/AliensAwake"
+    },
+    {
+      "title": "The ReThink of Thinking",
+      "summary": ". The source of Part Six, section 9. Live: <https://github.com/CoCivium/ReThinkThinking>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/ReThinkThinking>.",
+      "url": "https://github.com/CoCivium/ReThinkThinking",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/ReThinkThinking"
+    }
+  ]
+}

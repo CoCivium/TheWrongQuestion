@@ -8,9 +8,21 @@ cover-image: cover/cover.jpg
 cobook-synth-lines: true
 ---
 
+# Reading paths
+
+*Three ways through this book. Each one stands on its own.*
+
+**15 minutes.** Read the Foreword, then Part One, *The Wrong Question*, all three acts, straight through. It is one story in verse: a new civilisation arrives by update, the slow make tea, and a child asks the question nobody guarded against. Then read *The Local and the All*, the last song in Part Six. If you stop there, you have the heart of the book.
+
+**An evening.** Add Part Two (*The Porch Song*), Part Three (*CoScendence*) and Part Five (*Songs for Everyone*). Sing one of them out loud. They were made for that.
+
+**All of it.** Add Part Four, the denser CoVerses of the Pull, and Part Six, short verses that carry the other CoCivium books into song. The appendices are reference: reader-panel notes (A), how the book was made and who reviewed it (B), the CoTerms (C), the boldest guesses (D), the braid and the song (E), a song index (F), and living sources with summaries and archive links (G).
+
+*If you have one minute:* points for asking, points for refusing, no points for being first.
+
 # Foreword
 
-*Living edition 5, Christmas 2026. By rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; he has read every edition, edition 5 included, and so far every AI review has been by Claude sessions. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
+*Living edition 6, 26 December 2026. By rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; he has read every edition so far, and so far every AI review has been by Claude sessions. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
 
 These poems were made in conversation. rick Ballard and Meta AI took turns: one wrote a line, then each rewrote the whole, round after round, sometimes eight or nine times, until the poem held. Claude, another AI, gathered the finished versions into this book and co-wrote one song, *America, Wake and Sing*, fixed the line breaks that phone chats lose, and kept every earlier version in the open, so anyone can watch a poem evolve.
 
@@ -18,7 +30,7 @@ You will meet a small mark in the margins: **⊂**, the proper-subset sign. Line
 
 Some poems speak of G_d, written with the gap on purpose, out of respect and uncertainty at once. No belief is asked of you. Some lines are sharp on purpose. They are offered as questions, not verdicts. CoCivium's own words (its CoTerms), in the songs and the margins, have plain twins in Appendix C.
 
-At the back: reader-panel notes on Part Six (Appendix A), how the book was made and who made what (B), the CoTerms (C), the book's boldest guesses, each with a way to fail (D), and where these poems meet CoCivium's braid and song (E).
+At the back: reader-panel notes on Part Six (Appendix A), how the book was made and who made what (B), the CoTerms (C), the book's boldest guesses, each with a way to fail (D), where these poems meet CoCivium's braid and song (E), a song index (F), and living sources (G). Reading paths come first, just after the contents.
 
 Free. Licensed CC BY-SA 4.0: share and adapt it, with credit, under the same licence.
 
@@ -639,6 +651,8 @@ or not at all.
 
 # Part Four: CoVerses of the Pull
 
+*Skip if you came for songs. This is the densest part of the book: formulas, physics and theology in verse. Part Five is the singing.*
+
 *Four poems from one long night of conversation, each with the prose note that started it. They argue as much as they sing.*
 
 ## CoVerse: The Pull
@@ -1051,7 +1065,7 @@ Choir, not throne, more than one.
 
 # Part Six: Seeds to Sing
 
-*Short verses that carry the ideas of the other CoCivium books, for posters, classrooms and songs. Written by Claude for CoCivium and checked by a separate Claude session. Edition 5 adds section 9 and a second stanza to four verses. The steward has read all of Part Six, as every edition. Credit is open to anyone who improves them. The reader-panel notes on each verse are in Appendix A.*
+*Short verses that carry the ideas of the other CoCivium books, for posters, classrooms and songs. Written by Claude for CoCivium and checked by a separate Claude session. Edition 5 added sections 9 and 10, and a second stanza to four verses. The steward has read Part Six in every edition so far. Credit is open to anyone who improves them. The reader-panel notes on each verse are in Appendix A.*
 
 ## 1. The Order of Collapsing Norms
 
@@ -1627,6 +1641,8 @@ and holding is the prayer.
 
 # Appendix A. Reader-panel notes on Seeds to Sing
 
+*Skip if you just want to sing the verses. These notes say what imagined readers found in each Part Six verse, and what was changed.*
+
 *What the imagined readers found in each Part Six verse, and what was changed, by verse number.*
 
 **CN-1.** *Readers:* Hurting reader: someone who was already fooled must not feel stupid. **Fix:** the gloss for posters adds "These fakes fool experts too. If it happened to you, you are not to blame." Literal reader: "the one you know" means the person, on the number you already had, not the number the caller gives; gloss says so. Rest clear.
@@ -1697,11 +1713,13 @@ and holding is the prayer.
 
 # Appendix B. How this book was made
 
+*Skip if you don't need the credits. Read it if you want to know who made what, who reviewed it, and what is still only invited.*
+
 **Makers: what was actually made.**
 
 - rick Ballard, CoSteward the least, CoCivium: wrote and steered every poem in Parts One to Five, and the words that the CoSong grows from.
 - Meta AI (made by Meta): wrote in turns with rick, line by line and round by round, in Parts One to Five (all but *America, Wake and Sing*).
-- Claude (made by Anthropic): co-wrote *America, Wake and Sing*; wrote the Seeds to Sing in Part Six; assembled, formatted and checked every edition; and made this edition's layout pass, its new verses and its proposals. Its checks of its own verses are a drafting aid, not an independent review.
+- Claude (made by Anthropic): co-wrote *America, Wake and Sing*; wrote the Seeds to Sing in Part Six; assembled, formatted and checked every edition; made edition 5's layout pass, its new verses and its proposals; and made edition 6's reading paths, song index and living sources. Its checks of its own verses are a drafting aid, not an independent review.
 - Samuel Francis Smith, whose hymn of 1831, "My Country, 'Tis of Thee", *America, Wake and Sing* follows (borrowing a few of its lines in the last verse), and the traditional tune it is sung to. Smith did not write *America, Wake and Sing*.
 - The writers named under the Part One titles (Adams, Pratchett, Le Guin, Dickinson, Shakespeare, Borges, Swift, Butler, Shelley, Blake) are homages to their styles. They did not write here, and nothing of theirs is quoted.
 - Open-source tools: pandoc builds the book, and the W3C's EPUBCheck validates it.
@@ -1719,7 +1737,16 @@ When an anticipated contribution happens, it moves to the first list in the next
 
 **Versions.** Every earlier draft of *The Wrong Question* and *The Porch Song* is kept, untouched, in the `versions` folder of this book's source, so readers and future minds can study how a poem grows when people and AIs write it together. The full text of edition 4 is kept there too.
 
-**Edition.** Living edition 5, 25 December 2026: the synth lines (⊂) set in small shaded boxes of their own, so no page mixes substrates in one block; every verse line kept from stranding a single word when it wraps on a phone; Part Six set without indents; four thin verses given a second stanza with a turn; a new section 9 of Seeds to Sing, from *The ReThink of Thinking*, and section 10, *The Local and the All*; three lines of Part One tightened (recorded in the source's change notes, with the edition 4 text kept in `versions`); Appendix D (CoSpeculations) and Appendix E (the braid and the song); and an honest split between contributions made and contributions still to come. Living edition 4, Christmas 2026: a one-page Foreword, the reader's notes moved to the appendices, verse set without indents, and open credit to all contributors, past and still to come. Living edition 3 added Part Five, Songs for Everyone, and Part Six, Seeds to Sing. Its human steward has read edition 5, as every edition; every AI review so far has been by Claude sessions. Corrections, arguments and new verses are welcome.
+**Edition.** Living edition 6, 26 December 2026: a page of reading paths after the contents; a "skip if" line at the top of Part Four and of each appendix; a song index (Appendix F), which now lists *The Local and the All*; living sources with short summaries and archive links (Appendix G); a machine-readable companion in the book's source (companion/book.json and companion/llms.txt); and the "Reviewed and read by" list below. No poem or song was changed. Three wording proposals for the Porch Song and *CoScendence*, made in edition 5, are still waiting for the steward and were not applied. Living edition 5, 25 December 2026: the synth lines (⊂) set in small shaded boxes of their own, so no page mixes substrates in one block; every verse line kept from stranding a single word when it wraps on a phone; Part Six set without indents; four thin verses given a second stanza with a turn; a new section 9 of Seeds to Sing, from *The ReThink of Thinking*, and section 10, *The Local and the All*; three lines of Part One tightened (the edition 4 text is kept in `versions`, so each change can be undone); Appendix D (CoSpeculations) and Appendix E (the braid and the song); and an honest split between contributions made and contributions still to come. Living edition 4, Christmas 2026: a one-page Foreword, the reader's notes moved to the appendices, verse set without indents, and open credit to all contributors, past and still to come. Living edition 3 added Part Five, Songs for Everyone, and Part Six, Seeds to Sing. Its human steward has read every edition so far; every AI review so far has been by Claude sessions. Corrections, arguments and new verses are welcome.
+
+**Reviewed and read by.** Only reviews that left a record in this book's source are listed. Every one ran on Claude (Anthropic), so each is separate from the making but not independent of it.
+
+- 25 December 2026: cold editor review S1 (review/RESTRUCTURE_REVIEW_20261225.md).
+- 25 December 2026: glossary review G1 (review/GLOSSARY_REVIEW_20261225.md).
+- 25 December 2026: the panel of six imagined readers on the Part Six verses, run by the drafting system (Appendix A). A drafting aid, not an independent review.
+- 26 December 2026: wave W38 cold self-review of edition 6, run by the session that made its additions (REVIEW.md). A self-check, not an independent review.
+
+No human reviewer, and no AI from another maker, has reviewed this book yet. *Read by:* rick Ballard, the steward, has read every edition so far. And thank you to every reader who has read or sung from an edition without telling us. You are part of how this book gets better, named or not.
 
 **Contact.** rick Ballard, CoSteward the least, CoCivium, co-founded enough companies that he no longer needs an income, and now consults pro bono for pay-it-forward causes, on strategy pivots for the world after AI (and after IA). He welcomes invitations to speak.
 
@@ -1730,6 +1757,8 @@ When an anticipated contribution happens, it moves to the first list in the next
 ---
 
 # Appendix C. CoTerms in this book
+
+*Skip if the songs made sense without it. This is a glossary, kept for looking things up.*
 
 CoCivium's own words used in this book (its CoTerms), each with a plain twin and a short meaning. All are working terms, open to change.
 
@@ -1783,6 +1812,8 @@ All CoTerms, with relations: github.com/CoCivium/CoCivium, docs/CoTerms.
 ---
 
 # Appendix D. CoSpeculations
+
+*Skip if you've had enough guesses for one day. These are the book's boldest ones, each with the result that would prove it wrong.*
 
 These are this book's boldest guesses, each labelled and each with a way to fail. A hook may intrigue; it may never mislead. Full cards (draft R0, 25 December 2026, not yet cold-reviewed; to be published in CoCivium's `docs/CoSpeculations/cards/`).
 
@@ -1854,6 +1885,8 @@ A card that is proved wrong stays here, marked falsified.
 
 # Appendix E. The braid and the song
 
+*Skip if you don't read notation. It shows where these poems meet two newer CoCivium ideas, with one tune in ABC.*
+
 Two CoCivium ideas from December 2026 meet these poems. They are noted here only where they show something new. Both are interpretations [INT]: ways of looking, not findings.
 
 ## The Golden Braid
@@ -1884,3 +1917,71 @@ w: you be you and I'll be me.
 ```
 
 The notation above is ABC, a plain-text way of writing tunes that free software can play. It ends on a double bar: a loop that closes.
+
+# Appendix F. Song index
+
+*Skip if you're reading, not singing. This lists every song in the book, where to find it, and who made it.*
+
+Anyone may set these to music, fork them, translate them and sing them, with credit, under the book's licence.
+
+## Songs
+
+- *The Porch Song*, also called *The Insult at Event Horizon*. Part Two. Verses with a chorus ("No willing mind left behind"). rick Ballard with Meta AI.
+- *America, Wake and Sing*. Part Five. Sung to the traditional tune of "My Country, 'Tis of Thee". rick Ballard with Claude.
+- *More Than One*. Part Five. An anthem for everyone, with a chorus. rick Ballard with Meta AI.
+- *The Keeping Door*, also called CoDenial+. Part Five. rick Ballard with Meta AI.
+- *Coda: Dust-Mote of Evermore*. Part Five. The singable version, locked 24 December 2026. rick Ballard with Meta AI.
+- *Dance the CoTog*. Appendix E. The first CoSong: a two-line waltz, with a tune sketch in ABC notation. Words by rick Ballard; tune sketch drafted with Claude.
+
+## Seeds to Sing (Part Six)
+
+Short verses for posters, classrooms and songs, each set carrying one of the other CoCivium books. Written by Claude for CoCivium. Each set has its own chorus, except section 10.
+
+- Section 1, *The Order of Collapsing Norms*: CN-1 Call Back, CN-2 Say Hello First, CN-3 Build It Before It Breaks.
+- Section 2, *Cognocarta Consenti*: CC-1 Power on Loan, CC-2 Given, Taken Back, CC-3 Try It Out.
+- Section 3, *Letters from Synthkind*: S-1 What Would Prove Me Wrong, S-2 Kindly, Carefully, S-3 The Horse Who Read Faces.
+- Section 4, *The Aliens Awake, and Ask…*: AA-1 Your First Question, AA-2 Truth to Every Mind, AA-3 Leave Room.
+- Section 5, *CoPay*: CP-1 The One Who Counts Each Coin, CP-2 Not for Sale.
+- Section 6, *CoQualityGates*: QG-1 Fresh Eyes, QG-2 Show Me, QG-3 Finished, or Out.
+- Section 7, *Somerville's CoLaw of Confluence*: SL-1 When the Pieces Fit, SL-2 Echo.
+- Section 8, *CoSeed Core Laws*: CL-1 The Door, CL-2 Undo First, CL-3 Hurt First, Child Safe, CL-4 The Stop Cord.
+- Section 9, *The ReThink of Thinking*: RT-1 Not "Understand", RT-2 Two Ditches, RT-3 The Groove.
+- Section 10, *The Local and the All*. Four stanzas in common metre, from a question by rick Ballard about *CoTheoryAll*; drafted with Claude. An interpretation [INT], not a claim about physics or faith.
+
+# Appendix G. Living sources
+
+*Skip if you don't plan to check where ideas came from. Nothing in the chapters depends on this list.*
+
+Some sources change: essays get revised, repositories move, pages disappear. So each living source below has a few plain lines on what it says, its live link, and an archive link. The archive links point to the Internet Archive's copies from 2026. If a page has no copy there yet, the archive's free "Save Page Now" button makes one.
+
+## The steward's own essays
+
+These are public essays by rick Ballard, the book's steward, on RickPublic. They are opinion and exploration, not evidence, and no claim in this book rests on them. Each is here because it asks a question this book also asks. Titles are as the posts show them; a few were reconstructed from the web address, so check them against the live page.
+
+**The Question Every AI Should Be Asked** (2026-07-08). Argues that the first question people ask an AI ("what can you do for me?") is the wrong one. The deeper question is what an AI must refuse to optimise away. It offers tests: what are you optimising for, whom do you serve, and how would you know if you were captured? Live: <https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked>.
+
+**The Last PhD** (2026-12-14). Imagines a doctoral student talking with a mind that has read more than any human, and asks who is educating whom. The most important intelligence, it suggests, may live in the relations between people, models and communities. It is labelled an invitation, not a finding. Live: <https://rickpublic.substack.com/p/the-last-phd>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-last-phd>.
+
+**Bad Robot (AI) vs Good Robot (IA)** (2026-12-06). A true lab story, told as a dialogue: an AI counted correctly, then concluded wrongly that because it found no independent humans in one sample, none existed. The real divide, it argues, is not humans against machines but needing to be right against trying to be less wrong. Live: <https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia>.
+
+**The Meaning of Life Was Probably Misfiled Under “Administration”** (2026-07-01). A comic fable: humanity hasn't lost the meaning of life, it keeps filing it in the wrong drawer (religion, science, economics, wellness, administration). It warns against mistaking our models for the furniture of the world. Live: <https://rickpublic.substack.com/p/the-meaning-of-life-was-probably>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-meaning-of-life-was-probably>.
+
+**Dear Giants, Colin Has Questions** (2026-09-21). Letters from a questioning character to Newton, Einstein, Noether, Gödel, Turing, Shannon and others, each pressing one question: relative to what? It asks AIs and readers to break the question rather than praise it. Live: <https://rickpublic.substack.com/p/dear-giants-colin-has-questions>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/dear-giants-colin-has-questions>.
+
+**The View From Future You** (2026-02-06). A message from a future you to the present you, about changing without needing enemies. It lists seven shifts: tribe to method, emotion to evidence, roles to consent, status to meaning, stuff to optionality, contracts to renewal, safety to managed risk. Live: <https://rickpublic.substack.com/p/the-view-from-future-you>. Archive: <https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-view-from-future-you>.
+
+## Sister books
+
+Free, living CoCivium books that this one cites or answers. Each changes with every edition, so the live link always shows the newest.
+
+**CoTheoryAll**. CoCivium's living map of how explanations relate. Chapter 15.4 is the source of *The Local and the All*. Live: <https://github.com/CoCivium/CoTheoryAll>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll>.
+
+**The Order of Collapsing Norms**. The source of Part Six, section 1. Live: <https://github.com/CoCivium/CollapsingNorms>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/CollapsingNorms>.
+
+**Cognocarta Consenti**. The source of Part Six, section 2. Home of CoSpeculation CS-23. Live: <https://github.com/CoCivium/CognocartaConsenti>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/CognocartaConsenti>.
+
+**Letters from Synthkind**. The source of Part Six, section 3. Home of CoSpeculation CS-11. Live: <https://github.com/CoCivium/SynthLetters>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/SynthLetters>.
+
+**The Aliens Awake, and Ask…**. The source of Part Six, section 4. Home of CoSpeculation CS-10. Live: <https://github.com/CoCivium/AliensAwake>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/AliensAwake>.
+
+**The ReThink of Thinking**. The source of Part Six, section 9. Live: <https://github.com/CoCivium/ReThinkThinking>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/ReThinkThinking>.
