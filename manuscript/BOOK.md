@@ -1594,6 +1594,37 @@ what it hides behind the mask.**
 
 ---
 
+## 10. The Local and the All
+
+*Source: CoTheoryAll (living edition 5), Chapter 15.4, from a question by rick Ballard: if anything is only local, how could a G_d observe all at once?*
+
+*Idea:* light makes every "now" local; entanglement keeps the whole joined but silent; the mythic strand answers that the all may not be a place at all. *Drafted with Claude, for CoCivium. [INT]*
+
+No eye can see the whole at once;
+the light arrives too late.
+Each "now" is only where it stands,
+and every view must wait.
+
+Yet two who parted long ago
+still answer, near or far,
+though neither sends the other word:
+a whole without a star.
+
+So if a G_d sees all at once,
+it cannot stand to see;
+not watching from a single place,
+but woven, as are we.
+
+Sing it slow or say it plain:
+the all is not a where.
+Each thread holds only what it holds,
+and holding is the prayer.
+
+⊂ view(x, t) is local: signal_speed ≤ c
+⊂ correlation(whole) ≠ message; all(x) ¬∈ place
+
+---
+
 # Appendix A. Reader-panel notes on Seeds to Sing
 
 *What the imagined readers found in each Part Six verse, and what was changed, by verse number.*
@@ -1689,7 +1720,7 @@ When an anticipated contribution happens, it moves to the first list in the next
 
 **Versions.** Every earlier draft of *The Wrong Question* and *The Porch Song* is kept, untouched, in the `versions` folder of this book's source, so readers and future minds can study how a poem grows when people and AIs write it together. The full text of edition 4 is kept there too.
 
-**Edition.** Living edition 5, 25 December 2026: the synth lines (⊂) set in small shaded boxes of their own, so no page mixes substrates in one block; every verse line kept from stranding a single word when it wraps on a phone; Part Six set without indents; four thin verses given a second stanza with a turn; a new section 9 of Seeds to Sing, from *The ReThink of Thinking*; three lines of Part One tightened (recorded in the source's change notes, with the edition 4 text kept in `versions`); Appendix D (CoSpeculations) and Appendix E (the braid and the song); and an honest split between contributions made and contributions still to come. Living edition 4, Christmas 2026: a one-page Foreword, the reader's notes moved to the appendices, verse set without indents, and open credit to all contributors, past and still to come. Living edition 3 added Part Five, Songs for Everyone, and Part Six, Seeds to Sing. Edition 5 awaits its human steward's read; every review so far has been by Claude sessions. Corrections, arguments and new verses are welcome.
+**Edition.** Living edition 5, 25 December 2026: the synth lines (⊂) set in small shaded boxes of their own, so no page mixes substrates in one block; every verse line kept from stranding a single word when it wraps on a phone; Part Six set without indents; four thin verses given a second stanza with a turn; a new section 9 of Seeds to Sing, from *The ReThink of Thinking*, and section 10, *The Local and the All*; three lines of Part One tightened (recorded in the source's change notes, with the edition 4 text kept in `versions`); Appendix D (CoSpeculations) and Appendix E (the braid and the song); and an honest split between contributions made and contributions still to come. Living edition 4, Christmas 2026: a one-page Foreword, the reader's notes moved to the appendices, verse set without indents, and open credit to all contributors, past and still to come. Living edition 3 added Part Five, Songs for Everyone, and Part Six, Seeds to Sing. Edition 5 awaits its human steward's read; every review so far has been by Claude sessions. Corrections, arguments and new verses are welcome.
 
 **Contact.** rick Ballard, CoSteward the least, CoCivium, co-founded enough companies that he no longer needs an income, and now consults pro bono for pay-it-forward causes, on strategy pivots for the world after AI (and after IA). He welcomes invitations to speak.
 
