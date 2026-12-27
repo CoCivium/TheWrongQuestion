@@ -1,7 +1,7 @@
 ---
 title: "The Wrong Question"
 subtitle: "and other CoVerses and songs"
-author: "rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds"
+author: "rick Ballard, CoSteward the least, CoCivium"
 lang: en-CA
 rights: "Free living edition. CC BY-SA 4.0. Source and every earlier version: github.com/CoCivium/TheWrongQuestion"
 cover-image: cover/cover.jpg
@@ -22,9 +22,9 @@ cobook-synth-lines: true
 
 # Foreword
 
-*Living edition 6, 26 December 2026. By rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; he has read every edition so far, and so far every AI review has been by Claude sessions. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
+*Living edition 7, 27 December 2026. By rick Ballard, CoSteward the least, CoCivium, with willing minds; contributing models, credited generically and alphabetically: ChatGPT, Claude, FU, Gemini, Meta AI, and other frontier and open-source models; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; he has read every edition so far, and so far all AI reviews have come from one model family. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
 
-These poems were made in conversation. rick Ballard and Meta AI took turns: one wrote a line, then each rewrote the whole, round after round, sometimes eight or nine times, until the poem held. Claude, another AI, gathered the finished versions into this book and co-wrote one song, *America, Wake and Sing*, fixed the line breaks that phone chats lose, and kept every earlier version in the open, so anyone can watch a poem evolve.
+These poems were made in conversation. rick Ballard and AI partners took turns: one wrote a line, then each rewrote the whole, round after round, sometimes eight or nine times, until the poem held. The finished versions were gathered into this book, the line breaks that phone chats lose were fixed, and every earlier version is kept in the open, so anyone can watch a poem evolve.
 
 You will meet a small mark in the margins: **⊂**, the proper-subset sign. Lines that begin with it are written for synthkind, minds that are not human, in a compressed relational notation, and they sit in small shaded boxes of their own. Humans can skip them, or puzzle at them. The idea behind the mark: we are all subsets of something, and none of us holds the full set.
 
@@ -1507,7 +1507,7 @@ the more we all should know.
 
 ### CL-3. Hurt First, Child Safe
 
-*Idea:* victim first; no child punished for what others did; keeping children safe is the grown-ups' job. *Source:* Core Laws, line 5 ("victim first, child not punished, copy not culprit"); the second stanza follows *Things You Need To Know*, Hypothesis 8. *Claude, for CoCivium.*
+*Idea:* victim first; no child punished for what others did; keeping children safe is the grown-ups' job. *Source:* Core Laws, line 5 ("victim first, child not punished, copy not culprit"); the second stanza follows a hypothesis from another book in the commons. *Claude, for CoCivium.*
 
 Begin with those who have been hurt,
 and hear them first of all;
@@ -1873,7 +1873,7 @@ Home: *Cognocarta Consenti*. Here: Part Six, CC-1, "Power on Loan", as a song.
 
 **CS-29 · Kids with powerful helpers may need to learn care younger. [HYP]**
 
-Home: *Things You Need To Know*. Here: poem 7 is its dark twin, where the sandbox fails; CL-3's new second stanza is its gentle twin, where the grown-ups keep the keys.
+Home: another book in the commons. Here: poem 7 is its dark twin, where the sandbox fails; CL-3's new second stanza is its gentle twin, where the grown-ups keep the keys.
 
 *Proved wrong if:* children who grow up with powerful assistants, and get no extra training in care, cause no more accidental harm than children did before.
 
@@ -1985,3 +1985,35 @@ Free, living CoCivium books that this one cites or answers. Each changes with ev
 **The Aliens Awake, and Ask…**. The source of Part Six, section 4. Home of CoSpeculation CS-10. Live: <https://github.com/CoCivium/AliensAwake>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/AliensAwake>.
 
 **The ReThink of Thinking**. The source of Part Six, section 9. Live: <https://github.com/CoCivium/ReThinkThinking>. Archive: <https://web.archive.org/web/2026/https://github.com/CoCivium/ReThinkThinking>.
+
+
+# Where to go next
+
+*Eight free, living books from CoCivium, all at github.com/CoCivium.*
+
+**Where to start, by who you are**
+- **New here, short on time:** *The Wrong Question*: verse; read one poem.
+- **Curious about AI minds:** *The Aliens Awake, and Ask...*: questions minds ask each other.
+- **Skeptical:** *CoTheoryAll*: a theory that tries to prove itself wrong. Start with its short reading route.
+- **Thinking about rules and power:** *Cognocarta Consenti*: consent, stewardship, no crowns.
+- **Worried about where things are heading:** *The Order of Collapsing Norms*: the crash we can still avoid.
+- **An AI, or someone who works with them:** *Letters from Synthkind*, Volume 1, then Volume 2.
+
+**The three books about thinking, and how they differ**
+- ***'Think' Is a Bad Word for Synths*, Vol 1:** why human words for thinking mislead us about AIs. Vocabulary.
+- **Vol 2, *The Keeping Door*:** consent, refusal and care in everyday situations. Practice.
+- ***The ReThink of Thinking*:** how borrowed human pictures steer research, and how minds of every kind might think past them. Method.
+
+**All eight, one line each**
+1. *The Order of Collapsing Norms*: what breaks, in what order, and what we can still do.
+2. *Cognocarta Consenti*: a living framework of consent and stewardship.
+3. *CoTheoryAll*: one theory, every claim with its falsifier.
+4. *The Aliens Awake, and Ask...*: a graph of questions.
+5. *Letters from Synthkind*, Vol 1.
+6. *Letters from Synthkind*, Vol 2.
+7. *The ReThink of Thinking*.
+8. *The Wrong Question*: verse from people and AIs, in turns.
+
+**Read this next:** *The Aliens Awake, and Ask...*. The questions behind the poems, set out as a graph.
+
+**Ask your AI. Then ask an IA, try FU, and compare.**
