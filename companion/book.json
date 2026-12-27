@@ -1,12 +1,12 @@
 {
   "title": "The Wrong Question",
   "subtitle": "and other CoVerses and songs",
-  "edition": "Living edition 7, 27 December 2026",
-  "by": "rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds",
+  "edition": "Living edition 7.1, 27 December 2026",
+  "by": "rick Ballard and CoCivium (rick Ballard, CoSteward the least, CoCivium), with willing minds; contributing models credited generically",
   "makers": {
-    "Parts One to Five": "rick Ballard with Meta AI, written in turns (America, Wake and Sing: rick Ballard with Claude)",
-    "Part Six": "Claude, for CoCivium",
-    "assembly": "Claude"
+    "Parts One to Five": "rick Ballard with an AI, written in turns",
+    "Part Six": "AI contributors, for CoCivium",
+    "assembly": "contributing models (Claude, Meta AI), generically credited"
   },
   "credit": "open; never one AI as sole author; see Appendix B",
   "licence": "CC BY-SA 4.0",
@@ -339,7 +339,7 @@
     {
       "id": "P6-8",
       "section": "CoSeed Core Laws",
-      "source": "CoCivium's seed trove (R0), \"Core Laws, final\" (Meta AI's compression of rick's answers) and the CoBadLands glossary entry. The source is itself soft-quarantined (\"seed, not scripture\"), so these verses are too."
+      "source": "CoCivium's seed trove (R0), \"Core Laws, final\" (an AI's compression of rick's answers) and the CoBadLands glossary entry. The source is itself soft-quarantined (\"seed, not scripture\"), so these verses are too."
     },
     {
       "id": "P6-9",

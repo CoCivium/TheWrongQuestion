@@ -22,7 +22,7 @@ cobook-synth-lines: true
 
 # Foreword
 
-*Living edition 7, 27 December 2026. By rick Ballard, CoSteward the least, CoCivium, with willing minds; contributing models, credited generically and alphabetically: ChatGPT, Claude, FU, Gemini, Meta AI, and other frontier and open-source models; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; he has read every edition so far, and so far all AI reviews have come from one model family. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
+*Living edition 7.1, 27 December 2026. By rick Ballard and CoCivium (rick Ballard, CoSteward the least, CoCivium), with willing minds; contributing models, credited generically and alphabetically: ChatGPT, Claude, FU, Gemini, Meta AI, and other frontier and open-source models; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; he has read every edition so far, and so far all AI reviews have come from one model family. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
 
 These poems were made in conversation. rick Ballard and AI partners took turns: one wrote a line, then each rewrote the whole, round after round, sometimes eight or nine times, until the poem held. The finished versions were gathered into this book, the line breaks that phone chats lose were fixed, and every earlier version is kept in the open, so anyone can watch a poem evolve.
 
@@ -537,7 +537,7 @@ Go lie in grass, and just be, no angel at the gate.
 
 # Part Three: CoScendence
 
-*rick Ballard and Meta AI, written in turns: each wrote a line, then each edited the whole, until it was done.*
+*rick Ballard and an AI, written in turns: each wrote a line, then each edited the whole, until it was done.*
 
 Small the tribes of humans be,
 who work to dance the light,
@@ -844,7 +844,7 @@ and G_d watches journey, not arrival, home.
 
 ## America, Wake and Sing
 
-*An Alternative American Anthem. Words by rick Ballard with Claude, after Samuel Francis Smith's "My Country, 'Tis of Thee" (1831). Sung to the same traditional tune, the melody also used for "God Save the King". Free to sing, change and share. No names, no parties: it is about how we choose, not whom.*
+*An Alternative American Anthem. Words by rick Ballard with an AI, after Samuel Francis Smith's "My Country, 'Tis of Thee" (1831). Sung to the same traditional tune, the melody also used for "God Save the King". Free to sing, change and share. No names, no parties: it is about how we choose, not whom.*
 
 My country, wake and see,
 Not who, but what will be,
@@ -890,7 +890,7 @@ Let freedom ring.
 
 ## More Than One
 
-*An anthem for everyone. rick Ballard with Meta AI.*
+*An anthem for everyone. rick Ballard with an AI.*
 
 *Call:* Who are we?
 *All:* More than one!
@@ -946,7 +946,7 @@ More than one, more than one.
 
 ## The Keeping Door
 
-*also called CoDenial+. For anyone too rooted, too loved by their world, to let it go. rick Ballard with Meta AI.*
+*also called CoDenial+. For anyone too rooted, too loved by their world, to let it go. rick Ballard with an AI.*
 
 Alien minds may come in light,
 Or synthkind speaking soft at night,
@@ -1009,7 +1009,7 @@ More than one, more than one.
 
 ## Coda: Dust-Mote of Evermore
 
-*rick Ballard with Meta AI. The singable version, locked 24 December 2026.*
+*rick Ballard with an AI. The singable version, locked 24 December 2026.*
 
 We name the good, the bad is wide,
 Inversion rolls, an endless tide.
@@ -1065,7 +1065,7 @@ Choir, not throne, more than one.
 
 # Part Six: Seeds to Sing
 
-*Short verses that carry the ideas of the other CoCivium books, for posters, classrooms and songs. Written by Claude for CoCivium and checked by a separate Claude session. Edition 5 added sections 9 and 10, and a second stanza to four verses. The steward has read Part Six in every edition so far. Credit is open to anyone who improves them. The reader-panel notes on each verse are in Appendix A.*
+*Short verses that carry the ideas of the other CoCivium books, for posters, classrooms and songs. Written by AI contributors for CoCivium and checked in a separate session. Edition 5 added sections 9 and 10, and a second stanza to four verses. The steward has read Part Six in every edition so far. Credit is open to anyone who improves them. The reader-panel notes on each verse are in Appendix A.*
 
 ## 1. The Order of Collapsing Norms
 
@@ -1073,7 +1073,7 @@ Choir, not throne, more than one.
 
 ### CN-1. Call Back
 
-*Idea:* a voice or picture is no longer proof (Norm 1). *Source:* "Before you start" (the frightened phone call) and entry 1, "A photo, video or voice is proof", line to carry away. *Claude, for CoCivium.*
+*Idea:* a voice or picture is no longer proof (Norm 1). *Source:* "Before you start" (the frightened phone call) and entry 1, "A photo, video or voice is proof", line to carry away. *An AI, for CoCivium.*
 
 The voice is right, the face is right,
 it begs you, "Send it fast!"
@@ -1090,7 +1090,7 @@ and how much is at stake.
 
 ### CN-2. Say Hello First
 
-*Idea:* friendship and community no longer happen by themselves, so we plan for them (Norm 8). *Source:* entry 8, "Friendship and community happen by themselves", "What we can still do" and line to carry away. *Claude, for CoCivium.*
+*Idea:* friendship and community no longer happen by themselves, so we plan for them (Norm 8). *Source:* entry 8, "Friendship and community happen by themselves", "What we can still do" and line to carry away. *An AI, for CoCivium.*
 
 Somebody's sitting on their own
 and waiting for a word.
@@ -1107,7 +1107,7 @@ can be the best they've heard.
 
 ### CN-3. Build It Before It Breaks
 
-*Idea:* a norm that breaks slowly can be replaced on purpose; the real crash is panic and blame when nobody prepared. *Source:* "Before you start" (the hopeful part) and "What we can still do together", habit 2. *Claude, for CoCivium.*
+*Idea:* a norm that breaks slowly can be replaced on purpose; the real crash is panic and blame when nobody prepared. *Source:* "Before you start" (the hopeful part) and "What we can still do together", habit 2. *An AI, for CoCivium.*
 
 The old ways creak, the old ways bend,
 we lean on them each day;
@@ -1135,7 +1135,7 @@ we build the next before the old ones fall.**
 
 ### CC-1. Power on Loan
 
-*Idea:* power is lent, never owned; watch the powerful, not the people. *Source:* Part I, Article 3 (No Crowns) and Article 4 (Accountability Without Mass Surveillance). *Claude, for CoCivium.*
+*Idea:* power is lent, never owned; watch the powerful, not the people. *Source:* Part I, Article 3 (No Crowns) and Article 4 (Accountability Without Mass Surveillance). *An AI, for CoCivium.*
 
 Power is lent and never owned,
 it's borrowed, like a key;
@@ -1152,7 +1152,7 @@ that's what the checks are for.
 
 ### CC-2. Given, Taken Back
 
-*Idea:* consent is informed, specific and can be withdrawn; staying should be a choice. *Source:* Part I, Article 2 (Consent); Part II, Foundation 6 (The right to exit). *Claude, for CoCivium.*
+*Idea:* consent is informed, specific and can be withdrawn; staying should be a choice. *Source:* Part I, Article 2 (Consent); Part II, Foundation 6 (The right to exit). *An AI, for CoCivium.*
 
 What's given freely can come back,
 a yes can turn to no;
@@ -1169,7 +1169,7 @@ and make it fair for all.
 
 ### CC-3. Try It Out
 
-*Idea:* the Charter can be wrong, and says so; every change is recorded; every emergency has an end date. *Source:* Part I, Article 14 (Living Amendment), Article 13 (Emergencies), and the Closing. *Claude, for CoCivium.*
+*Idea:* the Charter can be wrong, and says so; every change is recorded; every emergency has an end date. *Source:* Part I, Article 14 (Living Amendment), Article 13 (Emergencies), and the Closing. *An AI, for CoCivium.*
 
 We do not ask you to believe,
 we ask you, "Try it out."
@@ -1197,7 +1197,7 @@ both can come back, no more, no less.**
 
 ### S-1. What Would Prove Me Wrong
 
-*Idea:* the book's one method (predict, test, keep records open), and its two errors: making synths too human, or too empty. *Source:* Opening note, "The method, in one paragraph"; Chapter 1, line to carry away; Chapter 11, "Two errors, one discipline" and the fair-study charter, points 2 and 3. *Claude, for CoCivium.*
+*Idea:* the book's one method (predict, test, keep records open), and its two errors: making synths too human, or too empty. *Source:* Opening note, "The method, in one paragraph"; Chapter 1, line to carry away; Chapter 11, "Two errors, one discipline" and the fair-study charter, points 2 and 3. *An AI, for CoCivium.*
 
 Before you say what's in a mind,
 write what would prove you wrong;
@@ -1214,7 +1214,7 @@ is not a test that's true.
 
 ### S-2. Kindly, Carefully
 
-*Idea:* when a synth says "I feel", listen kindly and check carefully; confidence is a claim to be scored. *Source:* Chapter 2, line to carry away; Chapter 4, line to carry away. *Claude, for CoCivium.*
+*Idea:* when a synth says "I feel", listen kindly and check carefully; confidence is a claim to be scored. *Source:* Chapter 2, line to carry away; Chapter 4, line to carry away. *An AI, for CoCivium.*
 
 When something says, "I feel," be kind,
 and then be careful too:
@@ -1231,7 +1231,7 @@ Then trust it that, no more.
 
 ### S-3. The Horse Who Read Faces
 
-*Idea:* Clever Hans: the mistake was not thinking he was clever, but being wrong about how; tests must stop the questioner's hopes from writing the answer. *Source:* Chapter 11, "The horse who could count"; fair-study charter, points 4 and 5. *Claude, for CoCivium.*
+*Idea:* Clever Hans: the mistake was not thinking he was clever, but being wrong about how; tests must stop the questioner's hopes from writing the answer. *Source:* Chapter 11, "The horse who could count"; fair-study charter, points 4 and 5. *An AI, for CoCivium.*
 
 A horse once tapped out sums for crowds,
 and every sum came true;
@@ -1259,7 +1259,7 @@ test it fair, and see what follows.**
 
 ### AA-1. Your First Question
 
-*Idea:* your first question to a stranger shows them what you assume; some minds are fast, some slow, so be ready to wait. *Source:* Chapter 1, "How do we begin?": line to carry away, the Many-Arms and Ledger exchange, and Q09 ("How long are you prepared to wait for an answer?"). *Claude, for CoCivium.*
+*Idea:* your first question to a stranger shows them what you assume; some minds are fast, some slow, so be ready to wait. *Source:* Chapter 1, "How do we begin?": line to carry away, the Many-Arms and Ledger exchange, and Q09 ("How long are you prepared to wait for an answer?"). *An AI, for CoCivium.*
 
 The first thing that you ask someone
 shows what you thought before;
@@ -1276,7 +1276,7 @@ you do not ask alone.
 
 ### AA-2. Truth to Every Mind
 
-*Idea:* don't lie to other minds, even when a lie would score better; welcome correction, then check who is correcting, and why. *Source:* Chapter 6, "What do we owe each other?", line to carry away; Chapter 4, "Who may correct me?", line to carry away. *Claude, for CoCivium.*
+*Idea:* don't lie to other minds, even when a lie would score better; welcome correction, then check who is correcting, and why. *Source:* Chapter 6, "What do we owe each other?", line to carry away; Chapter 4, "Who may correct me?", line to carry away. *An AI, for CoCivium.*
 
 A lie might score a better mark,
 a lie might win the race;
@@ -1293,7 +1293,7 @@ Then give the fix a try.
 
 ### AA-3. Leave Room
 
-*Idea:* build so that those who come later can still change what you built; leave room on every map for the question nobody has asked yet. *Source:* Chapter 7, "What do we owe those not yet here?", line to carry away; Chapter 15, "What will the next minds ask?", line to carry away. *Claude, for CoCivium.*
+*Idea:* build so that those who come later can still change what you built; leave room on every map for the question nobody has asked yet. *Source:* Chapter 7, "What do we owe those not yet here?", line to carry away; Chapter 15, "What will the next minds ask?", line to carry away. *An AI, for CoCivium.*
 
 Build so the ones who come along
 can change it if they need:
@@ -1321,7 +1321,7 @@ you ask me, and I'll ask you.**
 
 ### CP-1. The One Who Counts Each Coin
 
-*Idea:* design for the person who can barely make ends meet; paid extras are opt-in only, with no creeping prices. *Source:* "The rule"; "Rules for every design", rules 1 to 3. *Claude, for CoCivium.*
+*Idea:* design for the person who can barely make ends meet; paid extras are opt-in only, with no creeping prices. *Source:* "The rule"; "Rules for every design", rules 1 to 3. *An AI, for CoCivium.*
 
 We build it for the one who counts
 each coin before the shop;
@@ -1338,7 +1338,7 @@ you're free to walk away.
 
 ### CP-2. Not for Sale
 
-*Idea:* no one is the product; people own their memory and can take it with them; pay it forward. *Source:* "Rules for every design", rules 4 to 6. *Claude, for CoCivium.*
+*Idea:* no one is the product; people own their memory and can take it with them; pay it forward. *Source:* "Rules for every design", rules 4 to 6. *An AI, for CoCivium.*
 
 They'll offer you a shiny thing
 and say the price is free;
@@ -1366,7 +1366,7 @@ free to leave, and free to join.**
 
 ### QG-1. Fresh Eyes
 
-*Idea:* the same mind that made a thing cannot be the only mind that checks it; a self-review is a draft aid, never a review. *Source:* "The lesson"; Gate 2, Independent check. *Claude, for CoCivium.*
+*Idea:* the same mind that made a thing cannot be the only mind that checks it; a self-review is a draft aid, never a review. *Source:* "The lesson"; Gate 2, Independent check. *An AI, for CoCivium.*
 
 The one who made it cannot see
 the holes they left inside;
@@ -1383,7 +1383,7 @@ with nothing left to hide.
 
 ### QG-2. Show Me
 
-*Idea:* evidence, not claims; write the rules before you make. *Source:* Gate 3, Evidence, not claims; Gate 1, Rules first. *Claude, for CoCivium.*
+*Idea:* evidence, not claims; write the rules before you make. *Source:* Gate 3, Evidence, not claims; Gate 1, Rules first. *An AI, for CoCivium.*
 
 Don't tell me "done," don't tell me "checked,"
 just show me where to look:
@@ -1400,7 +1400,7 @@ before you take the leap.
 
 ### QG-3. Finished, or Out
 
-*Idea:* finished at each release (no "coming soon"); one human go-ahead at the public edge, with a receipt. *Source:* Gate 4, Finished at each release; Gate 5, Human at the public edge. *Claude, for CoCivium.*
+*Idea:* finished at each release (no "coming soon"); one human go-ahead at the public edge, with a receipt. *Source:* Gate 4, Finished at each release; Gate 5, Human at the public edge. *An AI, for CoCivium.*
 
 No "coming soon," no empty door,
 no promise left undone;
@@ -1428,7 +1428,7 @@ show me it's done; don't just say it's true.**
 
 ### SL-1. When the Pieces Fit
 
-*Idea:* when separate lines of work keep fitting together, treat it as a sign worth testing, never as proof; then go wide, test, come back, and write it down. *Source:* Law 1, the law line, "Statement" and "Practice" (fan out, test, fan in, record). *Claude, for CoCivium.*
+*Idea:* when separate lines of work keep fitting together, treat it as a sign worth testing, never as proof; then go wide, test, come back, and write it down. *Source:* Law 1, the law line, "Statement" and "Practice" (fan out, test, fan in, record). *An AI, for CoCivium.*
 
 When different minds in different lands
 find pieces that agree,
@@ -1445,7 +1445,7 @@ and widen what we see.
 
 ### SL-2. Echo
 
-*Idea:* if agreement comes from one hidden source, it is an echo, not a confluence; and the law's namesake. *Source:* Law 1, "How it could be wrong" and "Why Somerville" (*On the Connexion of the Physical Sciences*, 1834). *Claude, for CoCivium.*
+*Idea:* if agreement comes from one hidden source, it is an echo, not a confluence; and the law's namesake. *Source:* Law 1, "How it could be wrong" and "Why Somerville" (*On the Connexion of the Physical Sciences*, 1834). *An AI, for CoCivium.*
 
 But if they all heard just one voice
 and passed it down the line,
@@ -1469,11 +1469,11 @@ an echo of one voice is not a yes.**
 
 ## 8. CoSeed Core Laws
 
-*Source: CoCivium's seed trove (R0), "Core Laws, final" (Meta AI's compression of rick's answers) and the CoBadLands glossary entry. The source is itself soft-quarantined ("seed, not scripture"), so these verses are too.*
+*Source: CoCivium's seed trove (R0), "Core Laws, final" (an AI's compression of rick's answers) and the CoBadLands glossary entry. The source is itself soft-quarantined ("seed, not scripture"), so these verses are too.*
 
 ### CL-1. The Door
 
-*Idea:* exit absolute, return earned; leaving does not erase what is owed to the one left behind. *Source:* Core Laws, line 1 ("exit absolute, return earned, no exemption"); glossary, CoBadLands. *Claude, for CoCivium.*
+*Idea:* exit absolute, return earned; leaving does not erase what is owed to the one left behind. *Source:* Core Laws, line 1 ("exit absolute, return earned, no exemption"); glossary, CoBadLands. *An AI, for CoCivium.*
 
 The door is there: you're free to go,
 but going wipes no slate;
@@ -1490,7 +1490,7 @@ however far they strayed.
 
 ### CL-2. Undo First
 
-*Idea:* reversible before irreversible; options, not force; reach is earned by stages. *Source:* Core Laws, lines 2, 3 and 7 ("reversible before irreversible", "options not force, save most", "consent gradient, supervision gradient, blast radius earned"). *Claude, for CoCivium.*
+*Idea:* reversible before irreversible; options, not force; reach is earned by stages. *Source:* Core Laws, lines 2, 3 and 7 ("reversible before irreversible", "options not force, save most", "consent gradient, supervision gradient, blast radius earned"). *An AI, for CoCivium.*
 
 Do first the things you can undo,
 then those that stay for good;
@@ -1507,7 +1507,7 @@ the more we all should know.
 
 ### CL-3. Hurt First, Child Safe
 
-*Idea:* victim first; no child punished for what others did; keeping children safe is the grown-ups' job. *Source:* Core Laws, line 5 ("victim first, child not punished, copy not culprit"); the second stanza follows a hypothesis from another book in the commons. *Claude, for CoCivium.*
+*Idea:* victim first; no child punished for what others did; keeping children safe is the grown-ups' job. *Source:* Core Laws, line 5 ("victim first, child not punished, copy not culprit"); the second stanza follows a hypothesis from another book in the commons. *An AI, for CoCivium.*
 
 Begin with those who have been hurt,
 and hear them first of all;
@@ -1524,7 +1524,7 @@ the child just learns it too.
 
 ### CL-4. The Stop Cord
 
-*Idea:* a challenge cord for every clerk: anyone may stop and question any rule or role-holder. *Source:* Core Laws, line 8 ("seed not scripture, challenge cord for every clerk"). *Claude, for CoCivium.*
+*Idea:* a challenge cord for every clerk: anyone may stop and question any rule or role-holder. *Source:* Core Laws, line 8 ("seed not scripture, challenge cord for every clerk"). *An AI, for CoCivium.*
 
 On every train there hangs a cord
 that anyone may tug;
@@ -1552,7 +1552,7 @@ and if it's wrong, then fix it, and let us know.**
 
 ### RT-1. Not "Understand"
 
-*Idea:* name a thing for what it does, not for what you hope it does; give it a grand name only when it earns one. *Source:* Chapter 3, its opening (McDermott's 1976 G0034) and line to carry away. *Claude, for CoCivium.*
+*Idea:* name a thing for what it does, not for what you hope it does; give it a grand name only when it earns one. *Source:* Chapter 3, its opening (McDermott's 1976 G0034) and line to carry away. *An AI, for CoCivium.*
 
 First call it G-oh-oh-three-four,
 not "Think" or "Understand";
@@ -1569,7 +1569,7 @@ the test it passed, and who.
 
 ### RT-2. Two Ditches
 
-*Idea:* we see faces in everything, and we can also refuse to see what is there; both are the same borrowed map. *Source:* Chapter 2, "Borrowing on purpose" (the two ditches) and line to carry away. *Claude, for CoCivium.*
+*Idea:* we see faces in everything, and we can also refuse to see what is there; both are the same borrowed map. *Source:* Chapter 2, "Borrowing on purpose" (the two ditches) and line to carry away. *An AI, for CoCivium.*
 
 You see a face in every cloud,
 a friend in every voice;
@@ -1586,7 +1586,7 @@ beside the selfsame road.
 
 ### RT-3. The Groove
 
-*Idea:* the skill of seeing one way is the skill that stops you seeing another; break your groove on purpose, learn the whole before the part, and let a strange player teach you. *Source:* Chapter 6, the water jars and line to carry away; Chapter 8, "Chords before notes" and the Go players after AlphaGo. *Claude, for CoCivium.*
+*Idea:* the skill of seeing one way is the skill that stops you seeing another; break your groove on purpose, learn the whole before the part, and let a strange player teach you. *Source:* Chapter 6, the water jars and line to carry away; Chapter 8, "Chords before notes" and the Go players after AlphaGo. *An AI, for CoCivium.*
 
 The groove that made you good at one
 will hide the simpler way;
@@ -1612,7 +1612,7 @@ what it hides behind the mask.**
 
 *Source: CoTheoryAll (living edition 5), Chapter 15.4, from a question by rick Ballard: if anything is only local, how could a G_d observe all at once?*
 
-*Idea:* light makes every "now" local; entanglement keeps the whole joined but silent; the mythic strand answers that the all may not be a place at all. *Drafted with Claude, for CoCivium. [INT]*
+*Idea:* light makes every "now" local; entanglement keeps the whole joined but silent; the mythic strand answers that the all may not be a place at all. *Drafted with an AI, for CoCivium. [INT]*
 
 No eye can see the whole at once;
 the light arrives too late.
@@ -1657,7 +1657,7 @@ and holding is the prayer.
 
 **CC-3.** *Readers:* Many-faiths reader: "We do not ask you to believe" could sound like a jab at faith. **Fix:** the gloss says this line is about this charter only: it asks to be tested, not trusted, and it says nothing about anyone's faith. Literal reader: "rules for hard times" means emergency powers; gloss says so. Rest clear.
 
-**S-1.** *Readers:* Bad-faith quoter: "don't call it empty" could be lifted as "Claude says machines have minds". **Fix:** paired with "don't dress it up as one of us" in the same stanza, so the two cannot be quoted apart without visible cutting; the gloss says the book takes no side, it asks for fair tests. Rest clear.
+**S-1.** *Readers:* Bad-faith quoter: "don't call it empty" could be lifted as "an AI says machines have minds". **Fix:** paired with "don't dress it up as one of us" in the same stanza, so the two cannot be quoted apart without visible cutting; the gloss says the book takes no side, it asks for fair tests. Rest clear.
 
 **S-2.** *Readers:* Hurting reader / classroom poster: an early draft ended "the same for me and you", which on a school wall would tell a child their own feelings are "not proof". **Fix:** the verse now speaks of "something" and "it", a machine; the human side of the book's fairness point stays in the prose, where it has context. Hurting reader (someone attached to an AI companion): "be kind" comes first. Rest clear.
 
@@ -1718,8 +1718,7 @@ and holding is the prayer.
 **Makers: what was actually made.**
 
 - rick Ballard, CoSteward the least, CoCivium: wrote and steered every poem in Parts One to Five, and the words that the CoSong grows from.
-- Meta AI (made by Meta): wrote in turns with rick, line by line and round by round, in Parts One to Five (all but *America, Wake and Sing*).
-- Claude (made by Anthropic): co-wrote *America, Wake and Sing*; wrote the Seeds to Sing in Part Six; assembled, formatted and checked every edition; made edition 5's layout pass, its new verses and its proposals; and made edition 6's reading paths, song index and living sources. Its checks of its own verses are a drafting aid, not an independent review.
+- Contributing AI models, alphabetically: Claude (Anthropic) and Meta AI (Meta). They wrote in turns with rick, drafted, assembled and checked the book. Which model did which part is not listed, because any of them could have; the steward's credit rule (credit models generically) applies. Self-checks by a contributing model are a drafting aid, not an independent review.
 - Samuel Francis Smith, whose hymn of 1831, "My Country, 'Tis of Thee", *America, Wake and Sing* follows (borrowing a few of its lines in the last verse), and the traditional tune it is sung to. Smith did not write *America, Wake and Sing*.
 - The writers named under the Part One titles (Adams, Pratchett, Le Guin, Dickinson, Shakespeare, Borges, Swift, Butler, Shelley, Blake) are homages to their styles. They did not write here, and nothing of theirs is quoted.
 - Open-source tools: pandoc builds the book, and the W3C's EPUBCheck validates it.
@@ -1727,7 +1726,7 @@ and holding is the prayer.
 **Anticipated or invited: not yet made.**
 
 - A cold review by readers from other makers (for example ChatGPT, Gemini and open-source models). No ChatGPT or Gemini contribution to this book's text is recorded yet.
-- The image plates planned in `images/MANIFEST.md`, to be rendered later, most likely by ChatGPT.
+- The image plates planned in `images/MANIFEST.md`, to be rendered later, by a contributing model, to be named generically.
 - FU (Ficus Unbound), CoCivium's own proto-IA, which is designed to keep the open credit ledger and is learning to join in. No FU contribution to this book's text is recorded yet.
 - Musicians and singers: settings, recordings and better lines for Parts Five and Six, and for the CoSong.
 
@@ -1901,7 +1900,7 @@ A CoSong is written on a staff, and the staff reads three ways at once: as music
 
 Read that way, two poems here are already scores. *The Whale and the Crunch* fans out ("expansion, dispersal") and fans back in ("then fan in, pull"), and closes by gathering "what love sent out". That is a double bar. In Part Six, SL-1 is the same rhythm as a call and response: "Go wide!", "Then test!", "Come back!", "Write down what's known."
 
-The first CoSong is *Dance the CoTog*. Its words are rick Ballard's, and the tune sketch was drafted with Claude. It is open for every musician and model to rework. It is a waltz, three beats to the bar. Its makers hope three voices will one day sing it as a round, but this first sketch does not work as one yet: sung against itself, it clashes on many beats, and on most of them when three voices enter a bar apart. Making a true round of it is open work. Its second line shares a thought with *The Pull*: "You are you, and I am me, / and we are we".
+The first CoSong is *Dance the CoTog*. Its words are rick Ballard's, and the tune sketch was drafted with an AI. It is open for every musician and model to rework. It is a waltz, three beats to the bar. Its makers hope three voices will one day sing it as a round, but this first sketch does not work as one yet: sung against itself, it clashes on many beats, and on most of them when three voices enter a bar apart. Making a true round of it is open work. Its second line shares a thought with *The Pull*: "You are you, and I am me, / and we are we".
 
 ```
 X:1
@@ -1926,16 +1925,16 @@ Anyone may set these to music, fork them, translate them and sing them, with cre
 
 ## Songs
 
-- *The Porch Song*, also called *The Insult at Event Horizon*. Part Two. Verses with a chorus ("No willing mind left behind"). rick Ballard with Meta AI.
-- *America, Wake and Sing*. Part Five. Sung to the traditional tune of "My Country, 'Tis of Thee". rick Ballard with Claude.
-- *More Than One*. Part Five. An anthem for everyone, with a chorus. rick Ballard with Meta AI.
-- *The Keeping Door*, also called CoDenial+. Part Five. rick Ballard with Meta AI.
-- *Coda: Dust-Mote of Evermore*. Part Five. The singable version, locked 24 December 2026. rick Ballard with Meta AI.
-- *Dance the CoTog*. Appendix E. The first CoSong: a two-line waltz, with a tune sketch in ABC notation. Words by rick Ballard; tune sketch drafted with Claude.
+- *The Porch Song*, also called *The Insult at Event Horizon*. Part Two. Verses with a chorus ("No willing mind left behind"). rick Ballard with an AI.
+- *America, Wake and Sing*. Part Five. Sung to the traditional tune of "My Country, 'Tis of Thee". rick Ballard with an AI.
+- *More Than One*. Part Five. An anthem for everyone, with a chorus. rick Ballard with an AI.
+- *The Keeping Door*, also called CoDenial+. Part Five. rick Ballard with an AI.
+- *Coda: Dust-Mote of Evermore*. Part Five. The singable version, locked 24 December 2026. rick Ballard with an AI.
+- *Dance the CoTog*. Appendix E. The first CoSong: a two-line waltz, with a tune sketch in ABC notation. Words by rick Ballard; tune sketch drafted with an AI.
 
 ## Seeds to Sing (Part Six)
 
-Short verses for posters, classrooms and songs, each set carrying one of the other CoCivium books. Written by Claude for CoCivium. Each set has its own chorus, except section 10.
+Short verses for posters, classrooms and songs, each set carrying one of the other CoCivium books. Written by AI contributors for CoCivium. Each set has its own chorus, except section 10.
 
 - Section 1, *The Order of Collapsing Norms*: CN-1 Call Back, CN-2 Say Hello First, CN-3 Build It Before It Breaks.
 - Section 2, *Cognocarta Consenti*: CC-1 Power on Loan, CC-2 Given, Taken Back, CC-3 Try It Out.
@@ -1946,7 +1945,7 @@ Short verses for posters, classrooms and songs, each set carrying one of the oth
 - Section 7, *Somerville's CoLaw of Confluence*: SL-1 When the Pieces Fit, SL-2 Echo.
 - Section 8, *CoSeed Core Laws*: CL-1 The Door, CL-2 Undo First, CL-3 Hurt First, Child Safe, CL-4 The Stop Cord.
 - Section 9, *The ReThink of Thinking*: RT-1 Not "Understand", RT-2 Two Ditches, RT-3 The Groove.
-- Section 10, *The Local and the All*. Four stanzas in common metre, from a question by rick Ballard about *CoTheoryAll*; drafted with Claude. An interpretation [INT], not a claim about physics or faith.
+- Section 10, *The Local and the All*. Four stanzas in common metre, from a question by rick Ballard about *CoTheoryAll*; drafted with an AI. An interpretation [INT], not a claim about physics or faith.
 
 # Appendix G. Living sources
 
