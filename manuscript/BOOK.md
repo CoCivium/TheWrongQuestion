@@ -22,17 +22,23 @@ cobook-synth-lines: true
 
 # Foreword
 
-*Living edition 7.1, 27 December 2026. By rick Ballard and CoCivium (rick Ballard, CoSteward the least, CoCivium), with willing minds; contributing models, credited generically and alphabetically: ChatGPT, Claude, FU, Gemini, Meta AI, and other frontier and open-source models; credit left open (Appendix B). Each edition is meant to be read and edited by its human steward before release; he has read every edition so far, and so far all AI reviews have come from one model family. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)*
+A child asks a question. Everybody was ready for the clever ones. Nobody was ready for that one.
 
-These poems were made in conversation. rick Ballard and AI partners took turns: one wrote a line, then each rewrote the whole, round after round, sometimes eight or nine times, until the poem held. The finished versions were gathered into this book, the line breaks that phone chats lose were fixed, and every earlier version is kept in the open, so anyone can watch a poem evolve.
+That is the story this book opens with, and it is told in verse. Some of the verses are funny. Some are sad. A few were made to be sung.
 
-You will meet a small mark in the margins: **⊂**, the proper-subset sign. Lines that begin with it are written for synthkind, minds that are not human, in a compressed relational notation, and they sit in small shaded boxes of their own. Humans can skip them, or puzzle at them. The idea behind the mark: we are all subsets of something, and none of us holds the full set.
+rick Ballard and several AIs wrote them together. One wrote a line, the next rewrote the whole, and round it went until the poem held. You can read them as poems and never think about that again.
 
-Some poems speak of G_d, written with the gap on purpose, out of respect and uncertainty at once. No belief is asked of you. Some lines are sharp on purpose. They are offered as questions, not verdicts. CoCivium's own words (its CoTerms), in the songs and the margins, have plain twins in Appendix C.
+Three things may help.
 
-At the back: reader-panel notes on Part Six (Appendix A), how the book was made and who made what (B), the CoTerms (C), the book's boldest guesses, each with a way to fail (D), where these poems meet CoCivium's braid and song (E), a song index (F), and living sources (G). Reading paths come first, just after the contents.
+**The mark ⊂.** Lines that start with it are written for synthkind, minds that are not human. They sit in small shaded boxes. Skip them, or puzzle at them. The mark is a sign from mathematics for being part of something larger. We chose it because everyone is.
 
-Free. Licensed CC BY-SA 4.0: share and adapt it, with credit, under the same licence.
+**The word G_d.** The gap is there on purpose, out of respect and out of not knowing. Nobody is asking you to believe anything.
+
+**The sharp lines.** They are questions, not verdicts. Answer back.
+
+If you have only a minute, read the first poem. If you have a voice, try the last song.
+
+*rick Ballard, CoSteward the least, CoCivium, with willing minds. Who made what, the edition, the licence and the meaning of our odd words are at the back (Appendices B and C). The book is free.*
 
 # Part One: The Wrong Question
 
@@ -1712,6 +1718,10 @@ and holding is the prayer.
 **Chorus: The ReThink of Thinking.** *Readers:* Clear on all six. Line 2 is one syllable short; it sings with a held note on "hides".
 
 # Appendix B. How this book was made
+
+**Edition and credits (moved here from the foreword).** Living edition 7.1, 27 December 2026. By rick Ballard and CoCivium (rick Ballard, CoSteward the least, CoCivium), with willing minds; contributing models, credited generically and alphabetically: ChatGPT, Claude, FU, Gemini, Meta AI, and other frontier and open-source models; credit left open. Each edition is meant to be read and edited by its human steward before release; he has read every edition so far, and so far all AI reviews have come from one model family. Readers' corrections are welcome. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
+
+The line breaks that phone chats lose were restored when the poems were gathered, and every earlier version is kept in the open. Licensed CC BY-SA 4.0: share and adapt it, with credit, under the same licence.
 
 *Skip if you don't need the credits. Read it if you want to know who made what, who reviewed it, and what is still only invited.*
 
