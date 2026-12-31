@@ -20,3 +20,7 @@ The repository has no CHANGES or ROADMAP file and no recorded approval. The thre
 - Brief items: reading paths after the YAML header, before the Foreword (single-line paragraphs, safe under hard_line_breaks); skip-if lines on Part Four and Appendices A to G; Appendix G Living sources (6 posts, all CITE; 6 sister repos); companion files; "Reviewed and read by" in Appendix B.
 - Readability (Parts One to Six, verse lines as units): before avg 6.7, 0.0% over 35; after avg 6.7, 0.0%.
 - Build: workflow pandoc line (markdown+hard_line_breaks, --split-level=1) with cobook.css and cobook.lua. EPUBCheck 5.1.0: 0 fatals, 0 errors, 0 warnings.
+
+## 30 December 2026: last read before release
+
+Three open-source models from three makers (qwen3:14b, gemma3:12b, phi4:14b) each read the whole book in sections and answered "sound" or "fault", quoting the words. They flagged nearly every section, mostly because they took a chapter's title for a claim, a poem for an argument, or a hidden egg for a misprint. Every flag was read; those naming a number or a contradiction were checked against the text. None was a real fault. A useful result about the method: small models asked to find faults will find them.
