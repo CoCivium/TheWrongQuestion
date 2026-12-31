@@ -1,4 +1,4 @@
-# The Wrong Question, and other CoVerses and songs, living edition 7 (CoCivium)
+# The Wrong Question, and other CoVerses and songs, living edition 8 (CoCivium)
 How to cite: rick Ballard, CoSteward the least, CoCivium, with Meta AI, Claude and other willing minds, 2026. CC BY-SA 4.0. github.com/CoCivium/TheWrongQuestion
 Name the edition and the part or verse ID (for example "Part Six, RT-2"); poems change between editions, and every earlier version is kept in versions/.
 Parts One to Five were written in turns by rick Ballard and Meta AI; Part Six was written by Claude. Credit the right makers for the lines you quote.
